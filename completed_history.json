@@ -1369,5 +1369,204 @@
     "short1_youtube_url": "https://www.youtube.com/watch?v=8BJcbjCug9Y",
     "short2_youtube_id": "77DsN8CI6vI",
     "short2_youtube_url": "https://www.youtube.com/watch?v=77DsN8CI6vI"
+  },
+  {
+    "day": 13,
+    "status": "COMPLETED",
+    "scheduled_date": "2026-11-29",
+    "completed_date": "2026-12-02",
+    "brand": "ITC Sunfeast Dark Fantasy",
+    "contest_name": "Pure Indulgence - Win Pure 24K Gold Coins Every Hour",
+    "grand_prize": "5g 24K Pure Gold Coins & Taj Luxury Stay Vouchers",
+    "pack_cost": "₹30 & ₹60",
+    "sms_number": "8722487224",
+    "sms_format": "DARKFANTASY [8-DIGIT CODE]",
+    "topic_image": "assets/darkfantasy_gold_promo.jpg",
+    "thumbnail_path": "assets/thumbnails/day13_thumbnail.jpg",
+    "long_title": "Dark Fantasy Choco Fills Se Har Ghante 24K Sone Ka Sikka Kaise Jeetein? Wrapper SMS Proof 2026!",
+    "short1_title": "Dark Fantasy Se Asli Sone Ka Sikka? 🪙 Secret Code #shorts",
+    "short2_title": "Dark Fantasy 24K Gold Flash Alert! ⚡ Har Ghante Winner #shorts",
+    "long_script": "Kya sirf ₹30 & ₹60 kharch karke aap 5g 24K Pure Gold Coins ghar le ja sakte hain? Sunne mein thoda filmy lagta hai... par ITC Sunfeast Dark Fantasy ka naya 2026 campaign exactly yahi kar raha hai! \n\nIs trick ko shuru karne se pehle, Trendi Loots ko abhi subscribe kar lein taaki roz ke genuine giveaways aapko sabse pehle milein! \n\nAaj main aapko step-by-step bataunga ki Pure Indulgence - Win Pure 24K Gold Coins Every Hour mein sahi tarike se entry kaise daalni hai, taaki aapka code waste na ho. \n\nSabse pehle, shop par jaakar pack verify karein. Shopkeeper se fresh 2026 batch maangein aur front par promo banner zaroor verify karein. \n\nAb code kaise nikaalna hai? Wrapper ko peeche ke center seam se aaram se kholiye — andar silver foil ya flap par code clearly likha hota hai. Agar print halka lage, toh phone ki flashlight on karke paper par likh lein. \n\nNext step hai SMS submission... number note karein: 8722487224. Format likhein DARKFANTASY [8-DIGIT CODE] aur send kar dein. Thirty seconds ke andar official confirmation reply aa jayega! \n\nAb suniye sabse bada aur important timing secret... par usse pehle agar aapne abhi tak subscribe nahi kiya toh Trendi Loots ko subscribe zaroor kar lein! Dopehar 12 se 4 baje lakhon entries ek sath aati hain. Isliye subah 9:05 AM se 9:35 AM ke beech apna SMS bhejein, jab competition sabse kam hota hai. \n\nAgar number select hota hai, toh verified agency call karke basic KYC ke baad 5g 24K Pure Gold Coins bilkul free courier kar degi. Jaate-jaate Trendi Loots ko subscribe karein! Latest trendy deals ke liye Telegram join karein aur trending products ke liye description mein diye Amazon links check karein!",
+    "short1_script": "Kya ₹30 & ₹60 ka Dark Fantasy aapko 5g 24K Pure Gold Coins dilwa sakta hai? Bilkul haan... bas dukaan par yellow promo banner check karo aur wrapper ke andar ka code mat phenkna! Full step-by-step video niche screen par linked hai, abhi dekho!",
+    "short2_script": "Dark Fantasy lovers ke liye breaking loot! 5g 24K Pure Gold Coins & Taj Luxury Stay Vouchers jeetne ka official contest chal raha hai. Code bhejne ka number hai 8722487224, format: DARKFANTASY [8-DIGIT CODE]. Daily flash loot alerts chahiye? Toh turant bio se TrendiLoots Telegram join karo!",
+    "short1_thumbnail_path": "assets/thumbnails/day13_short1_thumbnail.jpg",
+    "short2_thumbnail_path": "assets/thumbnails/day13_short2_thumbnail.jpg",
+    "scenes": [
+      {
+        "scene_num": 1,
+        "badge": "FREE DARK FANTASY LOOT",
+        "title": "The ₹30 & ₹60 Dark Fantasy Mystery",
+        "subtitle": "Win 5g 24K Pure Gold Coins From Dark Fantasy Pack",
+        "theme_color": "#EF4444",
+        "price_original": "MRP Giveaway",
+        "price_discounted": "₹30 & ₹60 Pack",
+        "bullets": [
+          [
+            "Official ITC Sunfeast Dark Fantasy Contest",
+            "Authorized nationwide contest 2026"
+          ],
+          [
+            "Win 5g 24K Pure Gold Coins",
+            "Daily verified winner selection"
+          ],
+          [
+            "Secret Inner Code",
+            "Unique code inside pack"
+          ]
+        ],
+        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
+      },
+      {
+        "scene_num": 2,
+        "badge": "STEP 1: PACK CHECK",
+        "title": "Spot Genuine Promo Pack",
+        "subtitle": "How to Identify the Winning Pack at Shops",
+        "theme_color": "#F59E0B",
+        "price_original": null,
+        "price_discounted": "₹30 & ₹60 Packs",
+        "bullets": [
+          [
+            "Check Front Banner",
+            "Look for 'Pure Indulgence - Win Pure'"
+          ],
+          [
+            "Avoid Old Stock",
+            "Puraana non-promo stock mat khareedo"
+          ],
+          [
+            "Check Fresh 2026 Batch",
+            "Pack must be fresh and sealed"
+          ]
+        ],
+        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
+      },
+      {
+        "scene_num": 3,
+        "badge": "STEP 2: CODE HUNT",
+        "title": "Inner Foil Lot Code",
+        "subtitle": "Carefully Open Seam Without Tearing Code",
+        "theme_color": "#10B981",
+        "price_original": null,
+        "price_discounted": "Unique Code",
+        "bullets": [
+          [
+            "Open Seam Carefully",
+            "Pack ko kinare se dheere se kholiye"
+          ],
+          [
+            "Laser-Printed Code",
+            "Phone flashlight se code clear padhein"
+          ],
+          [
+            "Avoid 0 vs O Confusion",
+            "Letter O aur Number Zero verify karein"
+          ]
+        ],
+        "broll_keywords": "opening snack wrapper foil code macro lens"
+      },
+      {
+        "scene_num": 4,
+        "badge": "STEP 3: SMS GATEWAY",
+        "title": "SMS to 8722487224",
+        "subtitle": "Official Syntax: DARKFANTASY [8-DIGIT CODE]",
+        "theme_color": "#3B82F6",
+        "price_original": null,
+        "price_discounted": "Send to 8722487224",
+        "bullets": [
+          [
+            "Correct SMS Syntax",
+            "Type: DARKFANTASY TL84X92Q"
+          ],
+          [
+            "No Space Errors",
+            "Keyword aur code ke beech single space rakhein"
+          ],
+          [
+            "Instant Reply",
+            "30 seconds mein confirmation SMS receive hoga"
+          ]
+        ],
+        "broll_keywords": "smartphone messaging app typing code send button"
+      },
+      {
+        "scene_num": 5,
+        "badge": "STEP 4: TIMING TRICK",
+        "title": "Low-Traffic Winning Window",
+        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
+        "theme_color": "#8B5CF6",
+        "price_original": "Heavy Rush (12-4 PM)",
+        "price_discounted": "Golden Slot (9:05-9:35 AM)",
+        "bullets": [
+          [
+            "Avoid Peak Afternoon",
+            "Dopehar 12 se 4 server par heavy rush hota hai"
+          ],
+          [
+            "Morning Sweet Spot",
+            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
+          ],
+          [
+            "Randomizer Priority",
+            "Server clean entries priority par pick karta hai"
+          ]
+        ],
+        "broll_keywords": "clock ticking morning sunlight digital server traffic"
+      },
+      {
+        "scene_num": 6,
+        "badge": "STEP 5: PRIZE DISPATCH",
+        "title": "Winner KYC & Delivery",
+        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
+        "theme_color": "#EC4899",
+        "price_original": "Zero Extra Fees",
+        "price_discounted": "100% Free Dispatch",
+        "bullets": [
+          [
+            "Official Contact",
+            "ITC Sunfeast Dark Fantasy authorized agency calls winners"
+          ],
+          [
+            "ID Verification",
+            "Basic KYC verification on official portal"
+          ],
+          [
+            "Free Prize Dispatch",
+            "5g 24K Pure Gold Coins delivered free"
+          ]
+        ],
+        "broll_keywords": "delivery courier person handing box happy recipient"
+      },
+      {
+        "scene_num": 7,
+        "badge": "SUBSCRIBE & TELEGRAM",
+        "title": "Trendy Deals & Amazon Loots",
+        "subtitle": "Join @trendiloots & Check Description Links",
+        "theme_color": "#22C55E",
+        "price_original": "Daily Alerts",
+        "price_discounted": "Free Community",
+        "bullets": [
+          [
+            "Join @trendiloots",
+            "Latest trendy deals & 90% off drops on Telegram"
+          ],
+          [
+            "Trending Amazon Links",
+            "Smartphones, Headphones & TVs in description"
+          ],
+          [
+            "Subscribe Trendi Loots",
+            "YouTube par bell icon press karke daily updates paayein"
+          ]
+        ],
+        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
+      }
+    ],
+    "completed_at": "2026-12-02T05:55:48.521075+00:00",
+    "youtube_id": "YZiWhiZ-HGk",
+    "youtube_url": "https://www.youtube.com/watch?v=YZiWhiZ-HGk",
+    "short1_youtube_id": "leL_U7U8ZVo",
+    "short1_youtube_url": "https://www.youtube.com/watch?v=leL_U7U8ZVo",
+    "short2_youtube_id": "ajL-eWWJvWs",
+    "short2_youtube_url": "https://www.youtube.com/watch?v=ajL-eWWJvWs"
   }
 ]
