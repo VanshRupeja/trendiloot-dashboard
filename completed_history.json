@@ -1568,5 +1568,204 @@
     "short1_youtube_url": "https://www.youtube.com/watch?v=leL_U7U8ZVo",
     "short2_youtube_id": "ajL-eWWJvWs",
     "short2_youtube_url": "https://www.youtube.com/watch?v=ajL-eWWJvWs"
+  },
+  {
+    "day": 14,
+    "status": "COMPLETED",
+    "scheduled_date": "2026-11-30",
+    "completed_date": "2026-12-03",
+    "brand": "PepsiCo Doritos",
+    "contest_name": "Crunch & Win - Win Sony PS5 & 240Hz Curved Gaming Monitors",
+    "grand_prize": "Sony PlayStation 5 & 240Hz Curved Gaming Monitors",
+    "pack_cost": "₹20 & ₹30",
+    "sms_number": "9902391200",
+    "sms_format": "DORITOS [10-DIGIT CODE]",
+    "topic_image": "assets/doritos_ps5_promo.jpg",
+    "thumbnail_path": "assets/thumbnails/day14_thumbnail.jpg",
+    "long_title": "Doritos Nachos Se Free Sony PS5 & Gaming Monitor Kaise Jeetein? Secret Code Hunt Trick 2026!",
+    "short1_title": "20₹ Doritos Se Free Sony PS5? 🎮 Secret Wrapper Code #shorts",
+    "short2_title": "Doritos Crunch & Win Loot Alert! ⚡ Daily PS5 Winner #shorts",
+    "long_script": "Bahut log bolte hain ki brand contests sirf naam ke hote hain, kisi ko kuch nahi milta... par sach yeh hai ki zyadaatar log galat pack ya galat format ki wajah se disqualify ho jaate hain! \n\nShuru karne se pehle, Trendi Loots ko abhi subscribe kar lo taaki har verified contest ki sahi jaankari aapko milti rahe! \n\nAaj baat kar rahe hain PepsiCo Doritos ke official Crunch & Win - Win Sony PS5 & 240Hz Curved Gaming Monitors ki, jahan ₹20 & ₹30 ke pack par Sony PlayStation 5 & 240Hz Curved Gaming Monitors jeetne ka mauka mil raha hai. \n\nGalti number one: puraana stock! Dukaan par packet ke front mein promo ribbon zaroor dekhein; bina ribbon wala puraana stock skip kar dein. \n\nGalti number two: code padhne mein galti! Packet ko upar se faadne ke bajaye side seam se kholiye — andar silver foil wall par code print milega. \n\nGalti number three: SMS format mein space bhool jaana! Aapko 9902391200 par exact likhna hai: DORITOS [10-DIGIT CODE]. Message jaate hi automated server 30 seconds mein confirmation bhej deta hai. \n\nAb aate hain sabse important winning slot secret par... par usse pehle Trendi Loots ko subscribe aur bell icon press zaroor kar lein! Subah 9:05 se 9:35 ka low-traffic slot use karein... dopehar ke rush mein aapki entry bheed mein dab jaati hai. \n\nEnd mein yahi kahunga: Trendi Loots ko subscribe karein! Latest trendy deals ke liye TrendiLoots Telegram join karein aur trending gadgets khareedne ke liye description ke Amazon links zaroor dekhein!",
+    "short1_script": "90 percent log Doritos contest mein ek silly galti se haar jaate hain! Puraana pack mat lena... sirf 2026 promo pack dekho aur packet ke andar ka foil code se Sony PlayStation 5 try karo! Sahi SMS trick dekhne ke liye niche Related Video tap karo!",
+    "short2_script": "PepsiCo Doritos ka official 2026 giveaway active hai — prize mein mil raha hai Sony PlayStation 5! Apna code 9902391200 par DORITOS [10-DIGIT CODE] likh kar bhejo. Daily subah 10 fresh codes ke liye TrendiLoots Telegram abhi join karo!",
+    "short1_thumbnail_path": "assets/thumbnails/day14_short1_thumbnail.jpg",
+    "short2_thumbnail_path": "assets/thumbnails/day14_short2_thumbnail.jpg",
+    "scenes": [
+      {
+        "scene_num": 1,
+        "badge": "FREE DORITOS LOOT",
+        "title": "The ₹20 & ₹30 Doritos Mystery",
+        "subtitle": "Win Sony PlayStation 5 From Doritos Pack",
+        "theme_color": "#EF4444",
+        "price_original": "MRP Giveaway",
+        "price_discounted": "₹20 & ₹30 Pack",
+        "bullets": [
+          [
+            "Official PepsiCo Doritos Contest",
+            "Authorized nationwide contest 2026"
+          ],
+          [
+            "Win Sony PlayStation 5",
+            "Daily verified winner selection"
+          ],
+          [
+            "Secret Inner Code",
+            "Unique code inside packet"
+          ]
+        ],
+        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
+      },
+      {
+        "scene_num": 2,
+        "badge": "STEP 1: PACK CHECK",
+        "title": "Spot Genuine Promo Pack",
+        "subtitle": "How to Identify the Winning Pack at Shops",
+        "theme_color": "#F59E0B",
+        "price_original": null,
+        "price_discounted": "₹20 & ₹30 Packs",
+        "bullets": [
+          [
+            "Check Front Banner",
+            "Look for 'Crunch & Win - Win Sony PS'"
+          ],
+          [
+            "Avoid Old Stock",
+            "Puraana non-promo stock mat khareedo"
+          ],
+          [
+            "Check Fresh 2026 Batch",
+            "Pack must be fresh and sealed"
+          ]
+        ],
+        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
+      },
+      {
+        "scene_num": 3,
+        "badge": "STEP 2: CODE HUNT",
+        "title": "Inner Foil Lot Code",
+        "subtitle": "Carefully Open Seam Without Tearing Code",
+        "theme_color": "#10B981",
+        "price_original": null,
+        "price_discounted": "Unique Code",
+        "bullets": [
+          [
+            "Open Seam Carefully",
+            "Pack ko kinare se dheere se kholiye"
+          ],
+          [
+            "Laser-Printed Code",
+            "Phone flashlight se code clear padhein"
+          ],
+          [
+            "Avoid 0 vs O Confusion",
+            "Letter O aur Number Zero verify karein"
+          ]
+        ],
+        "broll_keywords": "opening snack wrapper foil code macro lens"
+      },
+      {
+        "scene_num": 4,
+        "badge": "STEP 3: SMS GATEWAY",
+        "title": "SMS to 9902391200",
+        "subtitle": "Official Syntax: DORITOS [10-DIGIT CODE]",
+        "theme_color": "#3B82F6",
+        "price_original": null,
+        "price_discounted": "Send to 9902391200",
+        "bullets": [
+          [
+            "Correct SMS Syntax",
+            "Type: DORITOS TL84X92Q1L"
+          ],
+          [
+            "No Space Errors",
+            "Keyword aur code ke beech single space rakhein"
+          ],
+          [
+            "Instant Reply",
+            "30 seconds mein confirmation SMS receive hoga"
+          ]
+        ],
+        "broll_keywords": "smartphone messaging app typing code send button"
+      },
+      {
+        "scene_num": 5,
+        "badge": "STEP 4: TIMING TRICK",
+        "title": "Low-Traffic Winning Window",
+        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
+        "theme_color": "#8B5CF6",
+        "price_original": "Heavy Rush (12-4 PM)",
+        "price_discounted": "Golden Slot (9:05-9:35 AM)",
+        "bullets": [
+          [
+            "Avoid Peak Afternoon",
+            "Dopehar 12 se 4 server par heavy rush hota hai"
+          ],
+          [
+            "Morning Sweet Spot",
+            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
+          ],
+          [
+            "Randomizer Priority",
+            "Server clean entries priority par pick karta hai"
+          ]
+        ],
+        "broll_keywords": "clock ticking morning sunlight digital server traffic"
+      },
+      {
+        "scene_num": 6,
+        "badge": "STEP 5: PRIZE DISPATCH",
+        "title": "Winner KYC & Delivery",
+        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
+        "theme_color": "#EC4899",
+        "price_original": "Zero Extra Fees",
+        "price_discounted": "100% Free Dispatch",
+        "bullets": [
+          [
+            "Official Contact",
+            "PepsiCo Doritos authorized agency calls winners"
+          ],
+          [
+            "ID Verification",
+            "Basic KYC verification on official portal"
+          ],
+          [
+            "Free Prize Dispatch",
+            "Sony PlayStation 5 delivered free"
+          ]
+        ],
+        "broll_keywords": "delivery courier person handing box happy recipient"
+      },
+      {
+        "scene_num": 7,
+        "badge": "SUBSCRIBE & TELEGRAM",
+        "title": "Trendy Deals & Amazon Loots",
+        "subtitle": "Join @trendiloots & Check Description Links",
+        "theme_color": "#22C55E",
+        "price_original": "Daily Alerts",
+        "price_discounted": "Free Community",
+        "bullets": [
+          [
+            "Join @trendiloots",
+            "Latest trendy deals & 90% off drops on Telegram"
+          ],
+          [
+            "Trending Amazon Links",
+            "Smartphones, Headphones & TVs in description"
+          ],
+          [
+            "Subscribe Trendi Loots",
+            "YouTube par bell icon press karke daily updates paayein"
+          ]
+        ],
+        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
+      }
+    ],
+    "completed_at": "2026-12-03T10:20:46.691782+00:00",
+    "youtube_id": "pCT7lB7_eWY",
+    "youtube_url": "https://www.youtube.com/watch?v=pCT7lB7_eWY",
+    "short1_youtube_id": "kTYYElae8p4",
+    "short1_youtube_url": "https://www.youtube.com/watch?v=kTYYElae8p4",
+    "short2_youtube_id": "RxJqlWsLpCg",
+    "short2_youtube_url": "https://www.youtube.com/watch?v=RxJqlWsLpCg"
   }
 ]
