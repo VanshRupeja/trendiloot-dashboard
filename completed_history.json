@@ -2173,5 +2173,208 @@
     "short1_youtube_url": "https://www.youtube.com/watch?v=AR5LOSQ9zUI",
     "short2_youtube_id": "-4Z3hyvu9Go",
     "short2_youtube_url": "https://www.youtube.com/watch?v=-4Z3hyvu9Go"
+  },
+  {
+    "day": 17,
+    "status": "COMPLETED",
+    "scheduled_date": "2026-12-03",
+    "completed_date": "2026-12-06",
+    "brand": "Cadbury Dairy Milk",
+    "contest_name": "Kuch Achha Ho Jaaye - Win 24K Pure Gold Bars",
+    "grand_prize": "10g 24K Pure Gold Bar & Free Shopping Vouchers",
+    "pack_cost": "₹20 & ₹50",
+    "amazon_asin": "B01D56M81C",
+    "official_contest_url": "https://www.cadbury.in",
+    "terms_url": "https://www.cadbury.in/terms",
+    "promo_pack_details": "Cadbury Dairy Milk ₹20 & ₹50 Gold Promo packs with golden ribbon and 10-digit code inside wrapper",
+    "sms_number": "6262642222",
+    "sms_format": "DAIRYMILK [10-DIGIT CODE]",
+    "topic_image": "assets/dairymilk_gold_promo.jpg",
+    "thumbnail_path": "assets/thumbnails/day17_thumbnail.jpg",
+    "long_title": "Cadbury Dairy Milk Se Free 10g 24K Pure Gold Bar Kaise Jeetein? Secret Code SMS Trick & Proof!",
+    "short1_title": "Dairy Milk Khaa Kar 10g 24K Pure Gold Bar? ⚡ Secret SMS Trick #shorts",
+    "short2_title": "Dairy Milk Mega Loot Alert! 🏆 Live Winner Secret #shorts",
+    "long_script": "Dosto ek quick update — Cadbury Dairy Milk ka Kuch Achha Ho Jaaye - Win 24K Pure Gold Bars tezi se viral ho raha hai, aur sirf ₹20 ke pack par 10g 24K Pure Gold Bar & Free Shopping Vouchers mil raha hai! \n\nTry karne se pehle dhyan rakho: Shopkeeper se fresh 2026 batch maangein aur front par promo banner zaroor verify karein. \n\nUske baad Wrapper ko peeche ke center seam se aaram se kholiye — andar silver foil ya flap par code clearly likha hota hai. \n\nAb 6262642222 par SMS bhejo: DAIRYMILK space apna 10-digit code. Bhejte hi 30 seconds mein confirmation aa jayega! \n\nAur haan, dopehar mein server jam rehta hai, isliye subah 9:05 se 9:35 AM ke slot mein bhejna sabse best hai! \n\nRoz aise hi genuine loots aur kal ka naya giveaway miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram join karo!",
+    "short1_script": "Dairy Milk ka 10g 24K Pure Gold Bar contest tezi se viral ho raha hai! Agar abhi tak wrapper ke andar ka code check nahi kiya toh aaj hi dekho! Pura SMS process aur timing trick niche Related Video mein hai!",
+    "short2_script": "Dairy Milk giveaway alert! 10g 24K Pure Gold Bar jeetne ke liye 6262642222 par DAIRYMILK space apna 10-digit code SMS karo. Subah 9:05 ka golden slot miss mat karna — Subscribe karo aur Telegram join karo!",
+    "scenes": [
+      {
+        "scene_num": 1,
+        "badge": "FREE DAIRY MILK LOOT",
+        "title": "The ₹20 & ₹50 Dairy Milk Mystery",
+        "subtitle": "Win 10g 24K Pure Gold Bar From Dairy Milk Pack",
+        "theme_color": "#EF4444",
+        "price_original": "MRP Giveaway",
+        "price_discounted": "₹20 & ₹50 Pack",
+        "bullets": [
+          [
+            "Official Cadbury Dairy Milk Contest",
+            "Authorized nationwide contest 2026"
+          ],
+          [
+            "Win 10g 24K Pure Gold Bar",
+            "Daily verified winner selection"
+          ],
+          [
+            "Secret Inner Code",
+            "Unique code inside pack"
+          ]
+        ],
+        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
+      },
+      {
+        "scene_num": 2,
+        "badge": "STEP 1: PACK CHECK",
+        "title": "Spot Genuine Promo Pack",
+        "subtitle": "How to Identify the Winning Pack at Shops",
+        "theme_color": "#F59E0B",
+        "price_original": null,
+        "price_discounted": "₹20 & ₹50 Packs",
+        "bullets": [
+          [
+            "Check Front Banner",
+            "Look for 'Kuch Achha Ho Jaaye - Win '"
+          ],
+          [
+            "Avoid Old Stock",
+            "Puraana non-promo stock mat khareedo"
+          ],
+          [
+            "Check Fresh 2026 Batch",
+            "Pack must be fresh and sealed"
+          ]
+        ],
+        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
+      },
+      {
+        "scene_num": 3,
+        "badge": "STEP 2: CODE HUNT",
+        "title": "Inner Foil Lot Code",
+        "subtitle": "Carefully Open Seam Without Tearing Code",
+        "theme_color": "#10B981",
+        "price_original": null,
+        "price_discounted": "Unique Code",
+        "bullets": [
+          [
+            "Open Seam Carefully",
+            "Pack ko kinare se dheere se kholiye"
+          ],
+          [
+            "Laser-Printed Code",
+            "Phone flashlight se code clear padhein"
+          ],
+          [
+            "Avoid 0 vs O Confusion",
+            "Letter O aur Number Zero verify karein"
+          ]
+        ],
+        "broll_keywords": "opening snack wrapper foil code macro lens"
+      },
+      {
+        "scene_num": 4,
+        "badge": "STEP 3: SMS GATEWAY",
+        "title": "SMS to 6262642222",
+        "subtitle": "Official Syntax: DAIRYMILK [10-DIGIT CODE]",
+        "theme_color": "#3B82F6",
+        "price_original": null,
+        "price_discounted": "Send to 6262642222",
+        "bullets": [
+          [
+            "Correct SMS Syntax",
+            "Type: DAIRYMILK TL84X92Q1L"
+          ],
+          [
+            "No Space Errors",
+            "Keyword aur code ke beech single space rakhein"
+          ],
+          [
+            "Instant Reply",
+            "30 seconds mein confirmation SMS receive hoga"
+          ]
+        ],
+        "broll_keywords": "smartphone messaging app typing code send button"
+      },
+      {
+        "scene_num": 5,
+        "badge": "STEP 4: TIMING TRICK",
+        "title": "Low-Traffic Winning Window",
+        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
+        "theme_color": "#8B5CF6",
+        "price_original": "Heavy Rush (12-4 PM)",
+        "price_discounted": "Golden Slot (9:05-9:35 AM)",
+        "bullets": [
+          [
+            "Avoid Peak Afternoon",
+            "Dopehar 12 se 4 server par heavy rush hota hai"
+          ],
+          [
+            "Morning Sweet Spot",
+            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
+          ],
+          [
+            "Randomizer Priority",
+            "Server clean entries priority par pick karta hai"
+          ]
+        ],
+        "broll_keywords": "clock ticking morning sunlight digital server traffic"
+      },
+      {
+        "scene_num": 6,
+        "badge": "STEP 5: PRIZE DISPATCH",
+        "title": "Winner KYC & Delivery",
+        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
+        "theme_color": "#EC4899",
+        "price_original": "Zero Extra Fees",
+        "price_discounted": "100% Free Dispatch",
+        "bullets": [
+          [
+            "Official Contact",
+            "Cadbury Dairy Milk authorized agency calls winners"
+          ],
+          [
+            "ID Verification",
+            "Basic KYC verification on official portal"
+          ],
+          [
+            "Free Prize Dispatch",
+            "10g 24K Pure Gold Bar delivered free"
+          ]
+        ],
+        "broll_keywords": "delivery courier person handing box happy recipient"
+      },
+      {
+        "scene_num": 7,
+        "badge": "SUBSCRIBE & TELEGRAM",
+        "title": "Trendy Deals & Amazon Loots",
+        "subtitle": "Join @trendiloots & Check Description Links",
+        "theme_color": "#22C55E",
+        "price_original": "Daily Alerts",
+        "price_discounted": "Free Community",
+        "bullets": [
+          [
+            "Join @trendiloots",
+            "Latest trendy deals & 90% off drops on Telegram"
+          ],
+          [
+            "Trending Amazon Links",
+            "Smartphones, Headphones & TVs in description"
+          ],
+          [
+            "Subscribe Trendi Loots",
+            "YouTube par bell icon press karke daily updates paayein"
+          ]
+        ],
+        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
+      }
+    ],
+    "_next_brand": "PepsiCo",
+    "_next_prize": "₹1,00,000 Cash & Samsung 5",
+    "completed_at": "2026-12-06T08:05:14.114556+00:00",
+    "youtube_id": "BDe99x2poDw",
+    "youtube_url": "https://www.youtube.com/watch?v=BDe99x2poDw",
+    "short1_youtube_id": "wb--KwZjtK4",
+    "short1_youtube_url": "https://www.youtube.com/watch?v=wb--KwZjtK4",
+    "short2_youtube_id": "kiMsi98464U",
+    "short2_youtube_url": "https://www.youtube.com/watch?v=kiMsi98464U"
   }
 ]
