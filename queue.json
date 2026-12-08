@@ -1,971 +1,765 @@
 [
   {
-    "day": 20,
+    "day": 16,
     "status": "PENDING",
-    "scheduled_date": "2026-12-06",
+    "scheduled_date": "2026-12-21",
     "completed_date": null,
-    "brand": "PepsiCo Sting Energy",
-    "contest_name": "Energy Ka King - Win Soundbars & Smartwatches Every Minute",
-    "grand_prize": "boAt 200W Soundbars & Noise Smartwatches",
-    "pack_cost": "₹20",
-    "amazon_asin": "B0799DCX58",
-    "official_contest_url": "https://www.pepsicoindia.co.in",
-    "terms_url": "https://www.pepsicoindia.co.in/terms",
-    "promo_pack_details": "Sting 250ml Red Energy bottle with golden promo cap and 10-digit alphanumeric code inside",
-    "sms_number": "9902391200",
-    "sms_format": "STING [10-DIGIT CODE]",
-    "topic_image": "assets/sting_soundbar_promo.jpg",
-    "thumbnail_path": "assets/thumbnails/day20_thumbnail.jpg",
-    "long_title": "PepsiCo Sting Energy Se Free boAt 200W Soundbars Kaise Jeetein? Secret Code SMS Trick & Proof!",
-    "short1_title": "Sting Energy Pi Kar boAt 200W Soundbars? ⚡ Secret SMS Trick #shorts",
-    "short2_title": "Sting Energy Mega Loot Alert! 🏆 Live Winner Secret #shorts",
-    "long_script": "Log bolte hain contests mein kuch nahi milta... par sach yeh hai ki zyadaatar log galat pack ya galat SMS format se bahar ho jaate hain! \n\nAbhi PepsiCo Sting Energy ka Energy Ka King - Win Soundbars & Smartwatches Every Minute chal raha hai, jahan ₹20 ke pack par boAt 200W Soundbars & Noise Smartwatches mil raha hai. \n\nGalti number one: puraana stock! Fridge se bottle uthate waqt cap par promo offer zaroor check karein; puraani plain cap wali bottle mein code nahi hota. \n\nGalti number two: Bottle ka yellow ya golden promo cap dhyan se kholiye — cap ke andar white liner par unique code laser-print hota hai. \n\nGalti number three: SMS mein space bhool jaana! 9902391200 par exact likho STING space apna 10-digit code. \n\nAur sabse zaroori tip: dopehar ke rush ke bajaye subah 9:05 se 9:35 AM ke slot mein try karo, winning chance kaafi badh jaata hai! \n\nAise hi verified loot aur kal ka naya contest miss na ho isliye Trendi Loots ko Subscribe karo, aur description se Telegram aur Amazon deals check karo!",
-    "short1_script": "90 percent log Sting Energy contest mein ek silly galti se haar jaate hain! Puraana pack mat lena, sirf 2026 promo pack dekho aur bottle ka promo cap se boAt 200W Soundbars jeeto! Sahi SMS trick niche Related Video mein hai!",
-    "short2_script": "Sting Energy par boAt 200W Soundbars jeetne ka official contest active hai! Apna code 9902391200 par STING space apna 10-digit code likh kar bhejo. Daily fresh codes ke liye Subscribe karo aur TrendiLoots Telegram join karo!",
-    "scenes": [
-      {
-        "scene_num": 1,
-        "badge": "FREE STING ENERGY LOOT",
-        "title": "The ₹20 Sting Energy Mystery",
-        "subtitle": "Win boAt 200W Soundbars From Sting Energy Pack",
-        "theme_color": "#EF4444",
-        "price_original": "MRP Giveaway",
-        "price_discounted": "₹20 Pack",
-        "bullets": [
-          [
-            "Official PepsiCo Sting Energy Contest",
-            "Authorized nationwide contest 2026"
-          ],
-          [
-            "Win boAt 200W Soundbars",
-            "Daily verified winner selection"
-          ],
-          [
-            "Secret Inner Code",
-            "Unique code inside bottle"
-          ]
-        ],
-        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
-      },
-      {
-        "scene_num": 2,
-        "badge": "STEP 1: PACK CHECK",
-        "title": "Spot Genuine Promo Pack",
-        "subtitle": "How to Identify the Winning Pack at Shops",
-        "theme_color": "#F59E0B",
-        "price_original": null,
-        "price_discounted": "₹20 Packs",
-        "bullets": [
-          [
-            "Check Front Banner",
-            "Look for 'Energy Ka King - Win Sound'"
-          ],
-          [
-            "Avoid Old Stock",
-            "Puraana non-promo stock mat khareedo"
-          ],
-          [
-            "Check Fresh 2026 Batch",
-            "Pack must be fresh and sealed"
-          ]
-        ],
-        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
-      },
-      {
-        "scene_num": 3,
-        "badge": "STEP 2: CODE HUNT",
-        "title": "Under-Cap Promo Code",
-        "subtitle": "Check Under Yellow / Golden Crown Cap",
-        "theme_color": "#10B981",
-        "price_original": null,
-        "price_discounted": "Unique Code",
-        "bullets": [
-          [
-            "Open Promo Cap",
-            "Bottle ke cap ke andar white liner dekhein"
-          ],
-          [
-            "Laser-Printed Code",
-            "Phone flashlight se code clear padhein"
-          ],
-          [
-            "Avoid 0 vs O Confusion",
-            "Letter O aur Number Zero verify karein"
-          ]
-        ],
-        "broll_keywords": "opening snack wrapper foil code macro lens"
-      },
-      {
-        "scene_num": 4,
-        "badge": "STEP 3: SMS GATEWAY",
-        "title": "SMS to 9902391200",
-        "subtitle": "Official Syntax: STING [10-DIGIT CODE]",
-        "theme_color": "#3B82F6",
-        "price_original": null,
-        "price_discounted": "Send to 9902391200",
-        "bullets": [
-          [
-            "Correct SMS Syntax",
-            "Type: STING TL84X92Q1L"
-          ],
-          [
-            "No Space Errors",
-            "Keyword aur code ke beech single space rakhein"
-          ],
-          [
-            "Instant Reply",
-            "30 seconds mein confirmation SMS receive hoga"
-          ]
-        ],
-        "broll_keywords": "smartphone messaging app typing code send button"
-      },
-      {
-        "scene_num": 5,
-        "badge": "STEP 4: TIMING TRICK",
-        "title": "Low-Traffic Winning Window",
-        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
-        "theme_color": "#8B5CF6",
-        "price_original": "Heavy Rush (12-4 PM)",
-        "price_discounted": "Golden Slot (9:05-9:35 AM)",
-        "bullets": [
-          [
-            "Avoid Peak Afternoon",
-            "Dopehar 12 se 4 server par heavy rush hota hai"
-          ],
-          [
-            "Morning Sweet Spot",
-            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
-          ],
-          [
-            "Randomizer Priority",
-            "Server clean entries priority par pick karta hai"
-          ]
-        ],
-        "broll_keywords": "clock ticking morning sunlight digital server traffic"
-      },
-      {
-        "scene_num": 6,
-        "badge": "STEP 5: PRIZE DISPATCH",
-        "title": "Winner KYC & Delivery",
-        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
-        "theme_color": "#EC4899",
-        "price_original": "Zero Extra Fees",
-        "price_discounted": "100% Free Dispatch",
-        "bullets": [
-          [
-            "Official Contact",
-            "PepsiCo Sting Energy authorized agency calls winners"
-          ],
-          [
-            "ID Verification",
-            "Basic KYC verification on official portal"
-          ],
-          [
-            "Free Prize Dispatch",
-            "boAt 200W Soundbars delivered free"
-          ]
-        ],
-        "broll_keywords": "delivery courier person handing box happy recipient"
-      },
-      {
-        "scene_num": 7,
-        "badge": "SUBSCRIBE & TELEGRAM",
-        "title": "Trendy Deals & Amazon Loots",
-        "subtitle": "Join @trendiloots & Check Description Links",
-        "theme_color": "#22C55E",
-        "price_original": "Daily Alerts",
-        "price_discounted": "Free Community",
-        "bullets": [
-          [
-            "Join @trendiloots",
-            "Latest trendy deals & 90% off drops on Telegram"
-          ],
-          [
-            "Trending Amazon Links",
-            "Smartphones, Headphones & TVs in description"
-          ],
-          [
-            "Subscribe Trendi Loots",
-            "YouTube par bell icon press karke daily updates paayein"
-          ]
-        ],
-        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
-      }
-    ]
-  },
-  {
-    "day": 21,
-    "status": "PENDING",
-    "scheduled_date": "2026-12-07",
-    "completed_date": null,
-    "brand": "Parle Hide & Seek",
-    "contest_name": "Flavours of Fun - Win HP Laptops & International Holidays",
-    "grand_prize": "HP Pavilion Gaming Laptops & Dubai Family Holiday",
-    "pack_cost": "₹30 & ₹50",
-    "amazon_asin": "B00TX93VUG",
-    "official_contest_url": "https://www.parleproducts.com",
-    "terms_url": "https://www.parleproducts.com/terms",
-    "promo_pack_details": "Hide & Seek ₹30 & ₹50 packs with holiday badge and 8-digit unique code printed on inner silver foil",
-    "sms_number": "8722487224",
-    "sms_format": "HIDESEEK [CODE]",
-    "topic_image": "assets/hideseek_laptop_promo.jpg",
-    "thumbnail_path": "assets/thumbnails/day21_thumbnail.jpg",
-    "long_title": "Parle Hide & Seek Se Free HP Pavilion Gaming Laptops Kaise Jeetein? Secret Code SMS Trick & Proof!",
-    "short1_title": "Hide & Seek Khaa Kar HP Pavilion Gaming Laptops? ⚡ Secret SMS Trick #shorts",
-    "short2_title": "Hide & Seek Mega Loot Alert! 🏆 Live Winner Secret #shorts",
-    "long_script": "Sirf 45 seconds mein samjho Parle Hide & Seek se HP Pavilion Gaming Laptops kaise jeetna hai! \n\nStep one: dukaan se ₹30 wala promo pack lena hai. Shopkeeper se fresh 2026 batch maangein aur front par promo banner zaroor verify karein. \n\nStep two: Wrapper ko peeche ke center seam se aaram se kholiye — andar silver foil ya flap par code clearly likha hota hai. \n\nStep three: apne phone se 8722487224 par HIDESEEK space apna 10-digit code bhejo — 30 seconds mein confirmation SMS aa jayega! \n\nAur step four, golden timing secret: subah 9:05 se 9:35 AM ke beech bheja gaya SMS sabse kam traffic mein process hota hai! \n\nWinner banne par call aur verification ke baad prize seedha ghar aata hai. Kal ka naya loot alert miss na ho isliye abhi Trendi Loots ko Subscribe karo, aur Telegram par live glitch deals check karo!",
-    "short1_script": "Hide & Seek se HP Pavilion Gaming Laptops jeetne ka 3-step formula! Promo pack lo, wrapper ke andar ka code note karo, aur subah 9:05 baje SMS bhejo! Full proof aur SMS number niche Related Video mein hai!",
-    "short2_script": "Flash alert! ₹30 ke Hide & Seek par HP Pavilion Gaming Laptops jeetne ka mauka miss mat karo! 8722487224 par HIDESEEK space apna 10-digit code send karo. Kal ke naye loot ke liye abhi Subscribe karo aur Telegram join karo!",
-    "scenes": [
-      {
-        "scene_num": 1,
-        "badge": "FREE HIDE & SEEK LOOT",
-        "title": "The ₹30 & ₹50 Hide & Seek Mystery",
-        "subtitle": "Win HP Pavilion Gaming Laptops From Hide & Seek Pack",
-        "theme_color": "#EF4444",
-        "price_original": "MRP Giveaway",
-        "price_discounted": "₹30 & ₹50 Pack",
-        "bullets": [
-          [
-            "Official Parle Hide & Seek Contest",
-            "Authorized nationwide contest 2026"
-          ],
-          [
-            "Win HP Pavilion Gaming Laptops",
-            "Daily verified winner selection"
-          ],
-          [
-            "Secret Inner Code",
-            "Unique code inside pack"
-          ]
-        ],
-        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
-      },
-      {
-        "scene_num": 2,
-        "badge": "STEP 1: PACK CHECK",
-        "title": "Spot Genuine Promo Pack",
-        "subtitle": "How to Identify the Winning Pack at Shops",
-        "theme_color": "#F59E0B",
-        "price_original": null,
-        "price_discounted": "₹30 & ₹50 Packs",
-        "bullets": [
-          [
-            "Check Front Banner",
-            "Look for 'Flavours of Fun - Win HP L'"
-          ],
-          [
-            "Avoid Old Stock",
-            "Puraana non-promo stock mat khareedo"
-          ],
-          [
-            "Check Fresh 2026 Batch",
-            "Pack must be fresh and sealed"
-          ]
-        ],
-        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
-      },
-      {
-        "scene_num": 3,
-        "badge": "STEP 2: CODE HUNT",
-        "title": "Inner Foil Lot Code",
-        "subtitle": "Carefully Open Seam Without Tearing Code",
-        "theme_color": "#10B981",
-        "price_original": null,
-        "price_discounted": "Unique Code",
-        "bullets": [
-          [
-            "Open Seam Carefully",
-            "Pack ko kinare se dheere se kholiye"
-          ],
-          [
-            "Laser-Printed Code",
-            "Phone flashlight se code clear padhein"
-          ],
-          [
-            "Avoid 0 vs O Confusion",
-            "Letter O aur Number Zero verify karein"
-          ]
-        ],
-        "broll_keywords": "opening snack wrapper foil code macro lens"
-      },
-      {
-        "scene_num": 4,
-        "badge": "STEP 3: SMS GATEWAY",
-        "title": "SMS to 8722487224",
-        "subtitle": "Official Syntax: HIDESEEK [CODE]",
-        "theme_color": "#3B82F6",
-        "price_original": null,
-        "price_discounted": "Send to 8722487224",
-        "bullets": [
-          [
-            "Correct SMS Syntax",
-            "Type: HIDESEEK TL84X92Q"
-          ],
-          [
-            "No Space Errors",
-            "Keyword aur code ke beech single space rakhein"
-          ],
-          [
-            "Instant Reply",
-            "30 seconds mein confirmation SMS receive hoga"
-          ]
-        ],
-        "broll_keywords": "smartphone messaging app typing code send button"
-      },
-      {
-        "scene_num": 5,
-        "badge": "STEP 4: TIMING TRICK",
-        "title": "Low-Traffic Winning Window",
-        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
-        "theme_color": "#8B5CF6",
-        "price_original": "Heavy Rush (12-4 PM)",
-        "price_discounted": "Golden Slot (9:05-9:35 AM)",
-        "bullets": [
-          [
-            "Avoid Peak Afternoon",
-            "Dopehar 12 se 4 server par heavy rush hota hai"
-          ],
-          [
-            "Morning Sweet Spot",
-            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
-          ],
-          [
-            "Randomizer Priority",
-            "Server clean entries priority par pick karta hai"
-          ]
-        ],
-        "broll_keywords": "clock ticking morning sunlight digital server traffic"
-      },
-      {
-        "scene_num": 6,
-        "badge": "STEP 5: PRIZE DISPATCH",
-        "title": "Winner KYC & Delivery",
-        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
-        "theme_color": "#EC4899",
-        "price_original": "Zero Extra Fees",
-        "price_discounted": "100% Free Dispatch",
-        "bullets": [
-          [
-            "Official Contact",
-            "Parle Hide & Seek authorized agency calls winners"
-          ],
-          [
-            "ID Verification",
-            "Basic KYC verification on official portal"
-          ],
-          [
-            "Free Prize Dispatch",
-            "HP Pavilion Gaming Laptops delivered free"
-          ]
-        ],
-        "broll_keywords": "delivery courier person handing box happy recipient"
-      },
-      {
-        "scene_num": 7,
-        "badge": "SUBSCRIBE & TELEGRAM",
-        "title": "Trendy Deals & Amazon Loots",
-        "subtitle": "Join @trendiloots & Check Description Links",
-        "theme_color": "#22C55E",
-        "price_original": "Daily Alerts",
-        "price_discounted": "Free Community",
-        "bullets": [
-          [
-            "Join @trendiloots",
-            "Latest trendy deals & 90% off drops on Telegram"
-          ],
-          [
-            "Trending Amazon Links",
-            "Smartphones, Headphones & TVs in description"
-          ],
-          [
-            "Subscribe Trendi Loots",
-            "YouTube par bell icon press karke daily updates paayein"
-          ]
-        ],
-        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
-      }
-    ]
-  },
-  {
-    "day": 22,
-    "status": "PENDING",
-    "scheduled_date": "2026-12-08",
-    "completed_date": null,
-    "brand": "PepsiCo Mountain Dew",
-    "contest_name": "Darr Ke Aage Jeet Hai - Win Stunt Superbikes & Action Cameras",
-    "grand_prize": "KTM Duke 200 Sports Bike & GoPro Hero 12",
-    "pack_cost": "₹20 & ₹40",
-    "amazon_asin": "B07D3NWW5F",
-    "official_contest_url": "https://www.mountaindew.in",
-    "terms_url": "https://www.mountaindew.in/terms",
-    "promo_pack_details": "Mountain Dew 250ml & 750ml bottles with neon green promotional label and 10-digit lot code under crown cap",
-    "sms_number": "9902391200",
-    "sms_format": "DEW [10-DIGIT CODE]",
-    "topic_image": "assets/mountaindew_bike_promo.jpg",
-    "thumbnail_path": "assets/thumbnails/day22_thumbnail.jpg",
-    "long_title": "PepsiCo Mountain Dew Se Free KTM Duke 200 Sports Bike Kaise Jeetein? Secret Code SMS Trick & Proof!",
-    "short1_title": "Mountain Dew Pi Kar KTM Duke 200 Sports Bike? ⚡ Secret SMS Trick #shorts",
-    "short2_title": "Mountain Dew Mega Loot Alert! 🏆 Live Winner Secret #shorts",
-    "long_script": "Market mein KTM Duke 200 Sports Bike lene jaoge toh hazaron rupaye lagenge... par PepsiCo Mountain Dew abhi sirf ₹20 ke pack par KTM Duke 200 Sports Bike & GoPro Hero 12 jeetne ka official mauka de raha hai! \n\nBas teen baatein dhyan rakho. Pehli, pack verification: Fridge se bottle uthate waqt cap par promo offer zaroor check karein; puraani plain cap wali bottle mein code nahi hota. \n\nDoosri, Bottle ka yellow ya golden promo cap dhyan se kholiye — cap ke andar white liner par unique code laser-print hota hai. Code ko pehle saaf paper par likh lena taaki typo na ho. \n\nTeesri aur sabse zaroori baat: 9902391200 par DEW space apna 10-digit code bhejo, woh bhi subah 9:05 se 9:35 ke low-traffic slot mein! \n\nRoz naye winners announce ho rahe hain. Video pasand aayi toh Like karo, kal ke naye loot ke liye Subscribe karo, aur Telegram join karo!",
-    "short1_script": "Hazaaron ka KTM Duke 200 Sports Bike aur entry sirf ₹20 mein! Mountain Dew ka 2026 contest live hai, bas bottle ka promo cap phenkna mat! Complete guide niche Related Video mein hai, tap karo!",
-    "short2_script": "Aaj ka sabse tagda loot: Mountain Dew mein KTM Duke 200 Sports Bike! Code bhejo 9902391200 par — likhna hai DEW space apna 10-digit code. Daily codes ke liye Subscribe karo aur bio se Telegram join karo!",
-    "scenes": [
-      {
-        "scene_num": 1,
-        "badge": "FREE MOUNTAIN DEW LOOT",
-        "title": "The ₹20 & ₹40 Mountain Dew Mystery",
-        "subtitle": "Win KTM Duke 200 Sports Bike From Mountain Dew Pack",
-        "theme_color": "#EF4444",
-        "price_original": "MRP Giveaway",
-        "price_discounted": "₹20 & ₹40 Pack",
-        "bullets": [
-          [
-            "Official PepsiCo Mountain Dew Contest",
-            "Authorized nationwide contest 2026"
-          ],
-          [
-            "Win KTM Duke 200 Sports Bike",
-            "Daily verified winner selection"
-          ],
-          [
-            "Secret Inner Code",
-            "Unique code inside bottle"
-          ]
-        ],
-        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
-      },
-      {
-        "scene_num": 2,
-        "badge": "STEP 1: PACK CHECK",
-        "title": "Spot Genuine Promo Pack",
-        "subtitle": "How to Identify the Winning Pack at Shops",
-        "theme_color": "#F59E0B",
-        "price_original": null,
-        "price_discounted": "₹20 & ₹40 Packs",
-        "bullets": [
-          [
-            "Check Front Banner",
-            "Look for 'Darr Ke Aage Jeet Hai - Wi'"
-          ],
-          [
-            "Avoid Old Stock",
-            "Puraana non-promo stock mat khareedo"
-          ],
-          [
-            "Check Fresh 2026 Batch",
-            "Pack must be fresh and sealed"
-          ]
-        ],
-        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
-      },
-      {
-        "scene_num": 3,
-        "badge": "STEP 2: CODE HUNT",
-        "title": "Under-Cap Promo Code",
-        "subtitle": "Check Under Yellow / Golden Crown Cap",
-        "theme_color": "#10B981",
-        "price_original": null,
-        "price_discounted": "Unique Code",
-        "bullets": [
-          [
-            "Open Promo Cap",
-            "Bottle ke cap ke andar white liner dekhein"
-          ],
-          [
-            "Laser-Printed Code",
-            "Phone flashlight se code clear padhein"
-          ],
-          [
-            "Avoid 0 vs O Confusion",
-            "Letter O aur Number Zero verify karein"
-          ]
-        ],
-        "broll_keywords": "opening snack wrapper foil code macro lens"
-      },
-      {
-        "scene_num": 4,
-        "badge": "STEP 3: SMS GATEWAY",
-        "title": "SMS to 9902391200",
-        "subtitle": "Official Syntax: DEW [10-DIGIT CODE]",
-        "theme_color": "#3B82F6",
-        "price_original": null,
-        "price_discounted": "Send to 9902391200",
-        "bullets": [
-          [
-            "Correct SMS Syntax",
-            "Type: DEW TL84X92Q1L"
-          ],
-          [
-            "No Space Errors",
-            "Keyword aur code ke beech single space rakhein"
-          ],
-          [
-            "Instant Reply",
-            "30 seconds mein confirmation SMS receive hoga"
-          ]
-        ],
-        "broll_keywords": "smartphone messaging app typing code send button"
-      },
-      {
-        "scene_num": 5,
-        "badge": "STEP 4: TIMING TRICK",
-        "title": "Low-Traffic Winning Window",
-        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
-        "theme_color": "#8B5CF6",
-        "price_original": "Heavy Rush (12-4 PM)",
-        "price_discounted": "Golden Slot (9:05-9:35 AM)",
-        "bullets": [
-          [
-            "Avoid Peak Afternoon",
-            "Dopehar 12 se 4 server par heavy rush hota hai"
-          ],
-          [
-            "Morning Sweet Spot",
-            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
-          ],
-          [
-            "Randomizer Priority",
-            "Server clean entries priority par pick karta hai"
-          ]
-        ],
-        "broll_keywords": "clock ticking morning sunlight digital server traffic"
-      },
-      {
-        "scene_num": 6,
-        "badge": "STEP 5: PRIZE DISPATCH",
-        "title": "Winner KYC & Delivery",
-        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
-        "theme_color": "#EC4899",
-        "price_original": "Zero Extra Fees",
-        "price_discounted": "100% Free Dispatch",
-        "bullets": [
-          [
-            "Official Contact",
-            "PepsiCo Mountain Dew authorized agency calls winners"
-          ],
-          [
-            "ID Verification",
-            "Basic KYC verification on official portal"
-          ],
-          [
-            "Free Prize Dispatch",
-            "KTM Duke 200 Sports Bike delivered free"
-          ]
-        ],
-        "broll_keywords": "delivery courier person handing box happy recipient"
-      },
-      {
-        "scene_num": 7,
-        "badge": "SUBSCRIBE & TELEGRAM",
-        "title": "Trendy Deals & Amazon Loots",
-        "subtitle": "Join @trendiloots & Check Description Links",
-        "theme_color": "#22C55E",
-        "price_original": "Daily Alerts",
-        "price_discounted": "Free Community",
-        "bullets": [
-          [
-            "Join @trendiloots",
-            "Latest trendy deals & 90% off drops on Telegram"
-          ],
-          [
-            "Trending Amazon Links",
-            "Smartphones, Headphones & TVs in description"
-          ],
-          [
-            "Subscribe Trendi Loots",
-            "YouTube par bell icon press karke daily updates paayein"
-          ]
-        ],
-        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
-      }
-    ]
-  },
-  {
-    "day": 23,
-    "status": "PENDING",
-    "scheduled_date": "2026-12-09",
-    "completed_date": null,
-    "brand": "ITC Sunfeast Dark Fantasy",
-    "contest_name": "Pure Indulgence - Win Pure 24K Gold Coins Every Hour",
-    "grand_prize": "5g 24K Pure Gold Coins & Taj Luxury Stay Vouchers",
-    "pack_cost": "₹30 & ₹60",
-    "amazon_asin": "B00TX93WOO",
-    "official_contest_url": "https://www.itcportal.com/darkfantasy",
-    "terms_url": "https://www.itcportal.com/terms",
-    "promo_pack_details": "Dark Fantasy Choco Fills packs with golden crown stamp and 8-digit code inside wrapper seam",
-    "sms_number": "8722487224",
-    "sms_format": "DARKFANTASY [CODE]",
-    "topic_image": "assets/darkfantasy_gold_promo.jpg",
-    "thumbnail_path": "assets/thumbnails/day23_thumbnail.jpg",
-    "long_title": "ITC Sunfeast Dark Fantasy Se Free 5g 24K Pure Gold Coins Kaise Jeetein? Secret Code SMS Trick & Proof!",
-    "short1_title": "Dark Fantasy Pi Kar 5g 24K Pure Gold Coins? ⚡ Secret SMS Trick #shorts",
-    "short2_title": "Dark Fantasy Mega Loot Alert! 🏆 Live Winner Secret #shorts",
-    "long_script": "Dosto ek quick update — ITC Sunfeast Dark Fantasy ka Pure Indulgence - Win Pure 24K Gold Coins Every Hour tezi se viral ho raha hai, aur sirf ₹30 ke pack par 5g 24K Pure Gold Coins & Taj Luxury Stay Vouchers mil raha hai! \n\nTry karne se pehle dhyan rakho: Fridge se bottle uthate waqt cap par promo offer zaroor check karein; puraani plain cap wali bottle mein code nahi hota. \n\nUske baad Bottle ka yellow ya golden promo cap dhyan se kholiye — cap ke andar white liner par unique code laser-print hota hai. \n\nAb 8722487224 par SMS bhejo: DARKFANTASY space apna 10-digit code. Bhejte hi 30 seconds mein confirmation aa jayega! \n\nAur haan, dopehar mein server jam rehta hai, isliye subah 9:05 se 9:35 AM ke slot mein bhejna sabse best hai! \n\nRoz aise hi genuine loots aur kal ka naya giveaway miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram join karo!",
-    "short1_script": "Dark Fantasy ka 5g 24K Pure Gold Coins contest tezi se viral ho raha hai! Agar abhi tak bottle ka promo cap check nahi kiya toh aaj hi dekho! Pura SMS process aur timing trick niche Related Video mein hai!",
-    "short2_script": "Dark Fantasy giveaway alert! 5g 24K Pure Gold Coins jeetne ke liye 8722487224 par DARKFANTASY space apna 10-digit code SMS karo. Subah 9:05 ka golden slot miss mat karna — Subscribe karo aur Telegram join karo!",
-    "scenes": [
-      {
-        "scene_num": 1,
-        "badge": "FREE DARK FANTASY LOOT",
-        "title": "The ₹30 & ₹60 Dark Fantasy Mystery",
-        "subtitle": "Win 5g 24K Pure Gold Coins From Dark Fantasy Pack",
-        "theme_color": "#EF4444",
-        "price_original": "MRP Giveaway",
-        "price_discounted": "₹30 & ₹60 Pack",
-        "bullets": [
-          [
-            "Official ITC Sunfeast Dark Fantasy Contest",
-            "Authorized nationwide contest 2026"
-          ],
-          [
-            "Win 5g 24K Pure Gold Coins",
-            "Daily verified winner selection"
-          ],
-          [
-            "Secret Inner Code",
-            "Unique code inside bottle"
-          ]
-        ],
-        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
-      },
-      {
-        "scene_num": 2,
-        "badge": "STEP 1: PACK CHECK",
-        "title": "Spot Genuine Promo Pack",
-        "subtitle": "How to Identify the Winning Pack at Shops",
-        "theme_color": "#F59E0B",
-        "price_original": null,
-        "price_discounted": "₹30 & ₹60 Packs",
-        "bullets": [
-          [
-            "Check Front Banner",
-            "Look for 'Pure Indulgence - Win Pure'"
-          ],
-          [
-            "Avoid Old Stock",
-            "Puraana non-promo stock mat khareedo"
-          ],
-          [
-            "Check Fresh 2026 Batch",
-            "Pack must be fresh and sealed"
-          ]
-        ],
-        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
-      },
-      {
-        "scene_num": 3,
-        "badge": "STEP 2: CODE HUNT",
-        "title": "Under-Cap Promo Code",
-        "subtitle": "Check Under Yellow / Golden Crown Cap",
-        "theme_color": "#10B981",
-        "price_original": null,
-        "price_discounted": "Unique Code",
-        "bullets": [
-          [
-            "Open Promo Cap",
-            "Bottle ke cap ke andar white liner dekhein"
-          ],
-          [
-            "Laser-Printed Code",
-            "Phone flashlight se code clear padhein"
-          ],
-          [
-            "Avoid 0 vs O Confusion",
-            "Letter O aur Number Zero verify karein"
-          ]
-        ],
-        "broll_keywords": "opening snack wrapper foil code macro lens"
-      },
-      {
-        "scene_num": 4,
-        "badge": "STEP 3: SMS GATEWAY",
-        "title": "SMS to 8722487224",
-        "subtitle": "Official Syntax: DARKFANTASY [CODE]",
-        "theme_color": "#3B82F6",
-        "price_original": null,
-        "price_discounted": "Send to 8722487224",
-        "bullets": [
-          [
-            "Correct SMS Syntax",
-            "Type: DARKFANTASY TL84X92Q"
-          ],
-          [
-            "No Space Errors",
-            "Keyword aur code ke beech single space rakhein"
-          ],
-          [
-            "Instant Reply",
-            "30 seconds mein confirmation SMS receive hoga"
-          ]
-        ],
-        "broll_keywords": "smartphone messaging app typing code send button"
-      },
-      {
-        "scene_num": 5,
-        "badge": "STEP 4: TIMING TRICK",
-        "title": "Low-Traffic Winning Window",
-        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
-        "theme_color": "#8B5CF6",
-        "price_original": "Heavy Rush (12-4 PM)",
-        "price_discounted": "Golden Slot (9:05-9:35 AM)",
-        "bullets": [
-          [
-            "Avoid Peak Afternoon",
-            "Dopehar 12 se 4 server par heavy rush hota hai"
-          ],
-          [
-            "Morning Sweet Spot",
-            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
-          ],
-          [
-            "Randomizer Priority",
-            "Server clean entries priority par pick karta hai"
-          ]
-        ],
-        "broll_keywords": "clock ticking morning sunlight digital server traffic"
-      },
-      {
-        "scene_num": 6,
-        "badge": "STEP 5: PRIZE DISPATCH",
-        "title": "Winner KYC & Delivery",
-        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
-        "theme_color": "#EC4899",
-        "price_original": "Zero Extra Fees",
-        "price_discounted": "100% Free Dispatch",
-        "bullets": [
-          [
-            "Official Contact",
-            "ITC Sunfeast Dark Fantasy authorized agency calls winners"
-          ],
-          [
-            "ID Verification",
-            "Basic KYC verification on official portal"
-          ],
-          [
-            "Free Prize Dispatch",
-            "5g 24K Pure Gold Coins delivered free"
-          ]
-        ],
-        "broll_keywords": "delivery courier person handing box happy recipient"
-      },
-      {
-        "scene_num": 7,
-        "badge": "SUBSCRIBE & TELEGRAM",
-        "title": "Trendy Deals & Amazon Loots",
-        "subtitle": "Join @trendiloots & Check Description Links",
-        "theme_color": "#22C55E",
-        "price_original": "Daily Alerts",
-        "price_discounted": "Free Community",
-        "bullets": [
-          [
-            "Join @trendiloots",
-            "Latest trendy deals & 90% off drops on Telegram"
-          ],
-          [
-            "Trending Amazon Links",
-            "Smartphones, Headphones & TVs in description"
-          ],
-          [
-            "Subscribe Trendi Loots",
-            "YouTube par bell icon press karke daily updates paayein"
-          ]
-        ],
-        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
-      }
-    ]
-  },
-  {
-    "day": 24,
-    "status": "PENDING",
-    "scheduled_date": "2026-12-10",
-    "completed_date": null,
-    "brand": "Nestle BarOne",
-    "contest_name": "Play Big - Win Sony PlayStation 5 & Smart Gaming TVs",
-    "grand_prize": "Sony PlayStation 5 & 55-inch 4K Smart TVs",
+    "brand": "ITC Bingo Tedhe Medhe",
+    "contest_name": "EAT.WIN.REPEAT Contest 2026",
+    "grand_prize": "Exciting Brand Prizes (See Official Pack T&C)",
     "pack_cost": "₹10 & ₹20",
-    "amazon_asin": "B00TX93WO3",
-    "official_contest_url": "https://www.nestle.in",
-    "terms_url": "https://www.nestle.in/terms",
-    "promo_pack_details": "BarOne chocolate pack with gaming controller art and 10-digit code inside back seam",
-    "sms_number": "6262642222",
-    "sms_format": "BARONE [10-DIGIT CODE]",
-    "topic_image": "assets/kitkat_ps5_promo.jpg",
-    "thumbnail_path": "assets/thumbnails/day24_thumbnail.jpg",
-    "long_title": "Nestle BarOne Se Free Sony PlayStation 5 Kaise Jeetein? Secret Code SMS Trick & Proof!",
-    "short1_title": "BarOne Khaa Kar Sony PlayStation 5? ⚡ Secret SMS Trick #shorts",
-    "short2_title": "BarOne Mega Loot Alert! 🏆 Live Winner Secret #shorts",
-    "long_script": "Kal hi ek dost ne dukaan se ₹10 ka BarOne liya... aur wrapper bina dekhe phenk diya! \n\nSach bataun? Usne seedha Sony PlayStation 5 jeetne ka mauka kachre mein daal diya! \n\nHaan dosto, Nestle BarOne ka Play Big - Win Sony PlayStation 5 & Smart Gaming TVs abhi live chal raha hai, aur roz lucky winners ko Sony PlayStation 5 & 55-inch 4K Smart TVs mil raha hai. Par 90 percent log do silly galtiyan karte hain. Pehli, bina dekhe puraana pack le lena! Shopkeeper se fresh 2026 batch maangein aur front par promo banner zaroor verify karein. \n\nDoosri galti, pack jaldi mein faad dena. Wrapper ko peeche ke center seam se aaram se kholiye — andar silver foil ya flap par code clearly likha hota hai. \n\nCode milte hi 6262642222 par SMS bhejo — bas likho BARONE space apna 10-digit code. Zero aur O ko dhyan se check karna! \n\nAb sabse bada winning secret — subah 9:05 se 9:35 ke beech SMS bhejo, jab traffic sabse kam hota hai! Roz aise hi naye ₹10 aur ₹20 ke loot alerts chahiye? Toh abhi Trendi Loots ko Subscribe karke Bell ON karo, aur live codes ke liye Telegram join karo!",
-    "short1_script": "₹10 ka BarOne khaaya aur wrapper bina dekhe phenk diya? Bhai Sony PlayStation 5 miss kar diya! wrapper ke andar ka code mein secret code hai! Pura SMS number aur timing trick niche Related Video mein hai, abhi dekho!",
-    "short2_script": "Ruko! BarOne par Sony PlayStation 5 bilkul free jeetne ka mauka live hai! Bas 6262642222 par BARONE space apna 10-digit code bhejo, subah 9:05 baje! Roz ke naye codes aur glitch deals ke liye abhi Subscribe karo aur Telegram join karo!",
+    "amazon_asin": "B00TX93V3O",
+    "official_contest_url": "https://www.bingotedhemedhe.co.in",
+    "terms_url": "https://www.bingotedhemedhe.co.in",
+    "promo_pack_details": "Bingo! Tedhe Medhe packs carrying the 'EAT.WIN.REPEAT' promo banner and front-of-pack QR code",
+    "sms_number": "QR Scan (bingotedhemedhe.co.in)",
+    "sms_format": "Scan Pack QR & Submit Details",
+    "entry_method": "Front-of-pack QR code scan on bingotedhemedhe.co.in",
+    "last_date": "31 December 2026",
+    "contest_timing": "Open 24x7 till 31 Dec 2026 (23:59:59 IST)",
+    "participation_limit": "1 entry per unique promo pack; 18+ Indian residents (not valid in Tamil Nadu)",
+    "topic_image": "assets/bingo_ps5_promo.jpg",
+    "thumbnail_path": "assets/thumbnails/day16_thumbnail.jpg",
+    "long_title": "ITC Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026: Last Date, Timing & How to Participate (2026)",
+    "short1_title": "Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 | Last Date & Rules! #shorts",
+    "short2_title": "Bingo Tedhe Medhe Live Offer (Last Date 31 December 2026) #shorts",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — ITC Bingo Tedhe Medhe ka EAT.WIN.REPEAT Contest 2026! Entry karne se pehle iski exact last date, timing aur participation limit zaroor jaan lijiye! \n\nYeh offer ₹10 ke designated promo packs par live hai, jisme Exciting Brand Prizes (See Official Pack T&C) mil rahe hain! \n\nParticipation process: Front-of-pack QR code scan on bingotedhemedhe.co.in. \n\nLast date ki baat karein toh yeh campaign 31 December 2026 tak valid hai. \n\nDaily timing window hai: Open 24x7 till 31 Dec 2026 (23:59:59 IST). \n\nAur kitni baar participate kar sakte hain? 1 entry per unique promo pack; 18+ Indian residents (not valid in Tamil Nadu). \n\nOfficial terms aur eligibility check karke hi entry submit karein. Kal ka naya verified offer miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram par live updates check karo!",
+    "short1_script": "Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 mein entry karne se pehle 3 rules note karo! Last date 31 December 2026, timing Open 24x7 till 31 Dec 2026 (23:59:59 IST), aur 1 entry per unique promo pack; 18+ Indian residents (not valid in Tamil Nadu)! Puri official details niche Related Video mein hai!",
+    "short2_script": "Live offer alert! ITC Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 31 December 2026 tak valid hai. Timing: Open 24x7 till 31 Dec 2026 (23:59:59 IST). Entry method: Front-of-pack QR code scan on bingotedhemedhe.co.in. Roz ke genuine updates ke liye Subscribe karo aur Telegram join karo!",
     "scenes": [
       {
         "scene_num": 1,
-        "badge": "FREE BARONE LOOT",
-        "title": "The ₹10 & ₹20 BarOne Mystery",
-        "subtitle": "Win Sony PlayStation 5 From BarOne Pack",
+        "badge": "LIVE BINGO TEDHE MEDHE OFFER",
+        "title": "EAT.WIN.REPEAT Contest 2026",
+        "subtitle": "ITC Bingo Tedhe Medhe — Active December 2026",
         "theme_color": "#EF4444",
-        "price_original": "MRP Giveaway",
-        "price_discounted": "₹10 & ₹20 Pack",
+        "price_original": "Official Promo",
+        "price_discounted": "₹10 & ₹20",
         "bullets": [
           [
-            "Official Nestle BarOne Contest",
-            "Authorized nationwide contest 2026"
+            "Brand: ITC Bingo Tedhe Medhe",
+            "EAT.WIN.REPEAT Contest 2026"
           ],
           [
-            "Win Sony PlayStation 5",
-            "Daily verified winner selection"
+            "Rewards",
+            "Exciting Brand Prizes (See Official Pack T"
           ],
           [
-            "Secret Inner Code",
-            "Unique code inside pack"
+            "Last Date",
+            "Valid till 31 December 2026"
           ]
-        ],
-        "broll_keywords": "luxury technology gadgets prize unboxing retail store"
+        ]
       },
       {
         "scene_num": 2,
-        "badge": "STEP 1: PACK CHECK",
-        "title": "Spot Genuine Promo Pack",
-        "subtitle": "How to Identify the Winning Pack at Shops",
+        "badge": "STEP 1: ELIGIBLE PACK",
+        "title": "Check Official Promo Pack",
+        "subtitle": "Verify Promo Callout Before Participating",
         "theme_color": "#F59E0B",
         "price_original": null,
-        "price_discounted": "₹10 & ₹20 Packs",
+        "price_discounted": "₹10 & ₹20",
         "bullets": [
           [
-            "Check Front Banner",
-            "Look for 'Play Big - Win Sony PlaySt'"
+            "Promo Pack Only",
+            "Look for official contest banner / QR on pack"
           ],
           [
-            "Avoid Old Stock",
-            "Puraana non-promo stock mat khareedo"
+            "Read Pack T&C",
+            "Confirm campaign validity & eligible SKU"
           ],
           [
-            "Check Fresh 2026 Batch",
-            "Pack must be fresh and sealed"
+            "Genuine Portal",
+            "https://www.bingotedhemedhe.co.in"
           ]
-        ],
-        "broll_keywords": "grocery supermarket snacks shelf shopper checking packaging"
+        ]
       },
       {
         "scene_num": 3,
-        "badge": "STEP 2: CODE HUNT",
-        "title": "Inner Foil Lot Code",
-        "subtitle": "Carefully Open Seam Without Tearing Code",
+        "badge": "STEP 2: LAST DATE & TIMING",
+        "title": "Valid Till 31 December 2026",
+        "subtitle": "Timing: Open 24x7 till 31 Dec 2026 (23:59:59 I",
         "theme_color": "#10B981",
-        "price_original": null,
-        "price_discounted": "Unique Code",
+        "price_original": "Deadline",
+        "price_discounted": "31 December 2026",
         "bullets": [
           [
-            "Open Seam Carefully",
-            "Pack ko kinare se dheere se kholiye"
+            "Last Date",
+            "Open till 31 December 2026 (or till stocks last)"
           ],
           [
-            "Laser-Printed Code",
-            "Phone flashlight se code clear padhein"
+            "Contest Timing",
+            "Open 24x7 till 31 Dec 2026 (23:59:59 IST)"
           ],
           [
-            "Avoid 0 vs O Confusion",
-            "Letter O aur Number Zero verify karein"
+            "Valid Entries",
+            "Submit only within active daily hours"
           ]
-        ],
-        "broll_keywords": "opening snack wrapper foil code macro lens"
+        ]
       },
       {
         "scene_num": 4,
-        "badge": "STEP 3: SMS GATEWAY",
-        "title": "SMS to 6262642222",
-        "subtitle": "Official Syntax: BARONE [10-DIGIT CODE]",
+        "badge": "STEP 3: HOW TO PARTICIPATE",
+        "title": "QR Scan (bingotedhemedhe.co.",
+        "subtitle": "Front-of-pack QR code scan on bingotedhemedhe.",
         "theme_color": "#3B82F6",
         "price_original": null,
-        "price_discounted": "Send to 6262642222",
+        "price_discounted": "Scan Pack QR & Submit De",
         "bullets": [
           [
-            "Correct SMS Syntax",
-            "Type: BARONE TL84X92Q1L"
+            "Entry Method",
+            "Front-of-pack QR code scan on bingotedhemedh"
           ],
           [
-            "No Space Errors",
-            "Keyword aur code ke beech single space rakhein"
+            "OTP Verification",
+            "Keep active mobile number ready"
           ],
           [
-            "Instant Reply",
-            "30 seconds mein confirmation SMS receive hoga"
+            "Save Proof",
+            "Keep pack/confirmation till claim completes"
           ]
-        ],
-        "broll_keywords": "smartphone messaging app typing code send button"
+        ]
       },
       {
         "scene_num": 5,
-        "badge": "STEP 4: TIMING TRICK",
-        "title": "Low-Traffic Winning Window",
-        "subtitle": "Why 9:05 AM to 9:35 AM Boosts Your Odds",
+        "badge": "STEP 4: ENTRY LIMIT",
+        "title": "Participation Limit & Rules",
+        "subtitle": "Check How Many Times You Can Participate",
         "theme_color": "#8B5CF6",
-        "price_original": "Heavy Rush (12-4 PM)",
-        "price_discounted": "Golden Slot (9:05-9:35 AM)",
+        "price_original": "18+ India",
+        "price_discounted": "Official Rules",
         "bullets": [
           [
-            "Avoid Peak Afternoon",
-            "Dopehar 12 se 4 server par heavy rush hota hai"
+            "Entry Limit",
+            "1 entry per unique promo pack; 18+ Indian re"
           ],
           [
-            "Morning Sweet Spot",
-            "Subah 9:05 AM se 9:35 AM traffic lowest hota hai"
+            "Age & Residency",
+            "18+ Indian residents only"
           ],
           [
-            "Randomizer Priority",
-            "Server clean entries priority par pick karta hai"
+            "State Rules",
+            "Check Tamil Nadu / regional exclusions in T&C"
           ]
-        ],
-        "broll_keywords": "clock ticking morning sunlight digital server traffic"
+        ]
       },
       {
         "scene_num": 6,
-        "badge": "STEP 5: PRIZE DISPATCH",
-        "title": "Winner KYC & Delivery",
-        "subtitle": "Zero Hidden Charges - Official Prize Dispatch",
+        "badge": "STEP 5: VERIFICATION",
+        "title": "Winner Verification & Claim",
+        "subtitle": "Always Use Official Brand Links Only",
         "theme_color": "#EC4899",
-        "price_original": "Zero Extra Fees",
-        "price_discounted": "100% Free Dispatch",
+        "price_original": "Zero Hidden Fees",
+        "price_discounted": "Official Claim",
         "bullets": [
           [
-            "Official Contact",
-            "Nestle BarOne authorized agency calls winners"
+            "Official Portal Only",
+            "https://www.bingotedhemedhe.co.in"
           ],
           [
-            "ID Verification",
-            "Basic KYC verification on official portal"
+            "KYC / UPI Match",
+            "Use your own verified mobile / UPI ID"
           ],
           [
-            "Free Prize Dispatch",
-            "Sony PlayStation 5 delivered free"
+            "No Scam Links",
+            "Never pay processing fees to claim prizes"
           ]
-        ],
-        "broll_keywords": "delivery courier person handing box happy recipient"
+        ]
       },
       {
         "scene_num": 7,
         "badge": "SUBSCRIBE & TELEGRAM",
-        "title": "Trendy Deals & Amazon Loots",
+        "title": "Verified Offers & Daily Deals",
         "subtitle": "Join @trendiloots & Check Description Links",
         "theme_color": "#22C55E",
         "price_original": "Daily Alerts",
-        "price_discounted": "Free Community",
+        "price_discounted": "Free Updates",
         "bullets": [
           [
             "Join @trendiloots",
-            "Latest trendy deals & 90% off drops on Telegram"
+            "Live verified deals & contest updates on Telegram"
           ],
           [
             "Trending Amazon Links",
-            "Smartphones, Headphones & TVs in description"
+            "Mobiles, Headphones & Smart TVs in description"
           ],
           [
             "Subscribe Trendi Loots",
-            "YouTube par bell icon press karke daily updates paayein"
+            "Tap Bell icon for verified daily guides"
           ]
-        ],
-        "broll_keywords": "telegram app screen smartphone notifications subscribe button"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "status": "PENDING",
+    "scheduled_date": "2026-12-22",
+    "completed_date": null,
+    "brand": "Ferrero Tic Tac",
+    "contest_name": "Tic Tac Scan & Win Offer 2026",
+    "grand_prize": "Assured Cashback / Promo Rewards (Pack Terms)",
+    "pack_cost": "Designated Scan & Win Packs",
+    "amazon_asin": "B075775P1M",
+    "official_contest_url": "https://www.tictac.com/in/en/",
+    "terms_url": "https://www.tictac.com/in/en/",
+    "promo_pack_details": "Designated Tic Tac 'Scan & Win' promotional packs (Hanger / Hangsell / Display Box)",
+    "sms_number": "QR Scan (tictac.com)",
+    "sms_format": "Scan Pack QR + Mobile OTP",
+    "entry_method": "Scan QR code printed on promo pack & verify via OTP on tictac.com",
+    "last_date": "31 December 2026",
+    "contest_timing": "09:00 AM – 07:00 PM IST daily (till stocks last)",
+    "participation_limit": "1 entry per unique pack code; 18+ Indian residents (excl. restricted states)",
+    "topic_image": "assets/ecommerce_deal.jpg",
+    "thumbnail_path": "assets/thumbnails/day17_thumbnail.jpg",
+    "long_title": "Ferrero Tic Tac Tic Tac Scan & Win Offer 2026: Last Date, Timing & How to Participate (2026)",
+    "short1_title": "Ferrero Tic Tac Tic Tac Scan & Win Offer 202 | Last Date & Rules! #shorts",
+    "short2_title": "Ferrero Tic Tac Live Offer (Last Date 31 December 2026) #shorts",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Ferrero Tic Tac ka Tic Tac Scan & Win Offer 2026! \n\nIsme eligible users ko Assured Cashback / Promo Rewards (Pack Terms) jeetne ka shandaar chance mil raha hai! \n\nStep-by-step process: Scan QR code printed on promo pack & verify via OTP on tictac.com. \n\nImportant dates aur rules note kar lo: is contest ki last date 31 December 2026 hai. \n\nParticipation timing: 09:00 AM – 07:00 PM IST daily (till stocks last). \n\nParticipation limit: 1 entry per unique pack code; 18+ Indian residents (excl. restricted states). \n\nEntry submit karne se pehle official pack par diye rules aur state eligibility zaroor verify karein. Roz aise hi genuine contest details aur verified deals ke liye Trendi Loots ko Subscribe karo, aur description se Telegram aur Amazon deals check karo!",
+    "short1_script": "Ferrero Tic Tac ka Tic Tac Scan & Win Offer 2026 31 December 2026 tak live hai! Timing: 09:00 AM – 07:00 PM IST daily (till stocks last). Limit: 1 entry per unique pack code; 18+ Indian residents (excl. restricted states). Complete verified guide niche Related Video mein hai, tap karke dekho!",
+    "short2_script": "Ferrero Tic Tac verified update! Scan QR code printed on promo pack & verify via OTP on tictac.com. Last date: 31 December 2026. Timing: 09:00 AM – 07:00 PM IST daily (till stocks last). Daily genuine offers ke liye Subscribe karo aur Telegram join karo!",
+    "scenes": [
+      {
+        "scene_num": 1,
+        "badge": "LIVE FERRERO TIC TAC OFFER",
+        "title": "Tic Tac Scan & Win Offer 2026",
+        "subtitle": "Ferrero Tic Tac — Active December 2026",
+        "theme_color": "#EF4444",
+        "price_original": "Official Promo",
+        "price_discounted": "Designated Scan & ",
+        "bullets": [
+          [
+            "Brand: Ferrero Tic Tac",
+            "Tic Tac Scan & Win Offer 2026"
+          ],
+          [
+            "Rewards",
+            "Assured Cashback / Promo Rewards (Pack Ter"
+          ],
+          [
+            "Last Date",
+            "Valid till 31 December 2026"
+          ]
+        ]
+      },
+      {
+        "scene_num": 2,
+        "badge": "STEP 1: ELIGIBLE PACK",
+        "title": "Check Official Promo Pack",
+        "subtitle": "Verify Promo Callout Before Participating",
+        "theme_color": "#F59E0B",
+        "price_original": null,
+        "price_discounted": "Designated Scan & ",
+        "bullets": [
+          [
+            "Promo Pack Only",
+            "Look for official contest banner / QR on pack"
+          ],
+          [
+            "Read Pack T&C",
+            "Confirm campaign validity & eligible SKU"
+          ],
+          [
+            "Genuine Portal",
+            "https://www.tictac.com/in/en/"
+          ]
+        ]
+      },
+      {
+        "scene_num": 3,
+        "badge": "STEP 2: LAST DATE & TIMING",
+        "title": "Valid Till 31 December 2026",
+        "subtitle": "Timing: 09:00 AM – 07:00 PM IST daily (till st",
+        "theme_color": "#10B981",
+        "price_original": "Deadline",
+        "price_discounted": "31 December 2026",
+        "bullets": [
+          [
+            "Last Date",
+            "Open till 31 December 2026 (or till stocks last)"
+          ],
+          [
+            "Contest Timing",
+            "09:00 AM – 07:00 PM IST daily (till stocks l"
+          ],
+          [
+            "Valid Entries",
+            "Submit only within active daily hours"
+          ]
+        ]
+      },
+      {
+        "scene_num": 4,
+        "badge": "STEP 3: HOW TO PARTICIPATE",
+        "title": "QR Scan (tictac.com)",
+        "subtitle": "Scan QR code printed on promo pack & verify vi",
+        "theme_color": "#3B82F6",
+        "price_original": null,
+        "price_discounted": "Scan Pack QR + Mobile OT",
+        "bullets": [
+          [
+            "Entry Method",
+            "Scan QR code printed on promo pack & verify "
+          ],
+          [
+            "OTP Verification",
+            "Keep active mobile number ready"
+          ],
+          [
+            "Save Proof",
+            "Keep pack/confirmation till claim completes"
+          ]
+        ]
+      },
+      {
+        "scene_num": 5,
+        "badge": "STEP 4: ENTRY LIMIT",
+        "title": "Participation Limit & Rules",
+        "subtitle": "Check How Many Times You Can Participate",
+        "theme_color": "#8B5CF6",
+        "price_original": "18+ India",
+        "price_discounted": "Official Rules",
+        "bullets": [
+          [
+            "Entry Limit",
+            "1 entry per unique pack code; 18+ Indian res"
+          ],
+          [
+            "Age & Residency",
+            "18+ Indian residents only"
+          ],
+          [
+            "State Rules",
+            "Check Tamil Nadu / regional exclusions in T&C"
+          ]
+        ]
+      },
+      {
+        "scene_num": 6,
+        "badge": "STEP 5: VERIFICATION",
+        "title": "Winner Verification & Claim",
+        "subtitle": "Always Use Official Brand Links Only",
+        "theme_color": "#EC4899",
+        "price_original": "Zero Hidden Fees",
+        "price_discounted": "Official Claim",
+        "bullets": [
+          [
+            "Official Portal Only",
+            "https://www.tictac.com/in/en/"
+          ],
+          [
+            "KYC / UPI Match",
+            "Use your own verified mobile / UPI ID"
+          ],
+          [
+            "No Scam Links",
+            "Never pay processing fees to claim prizes"
+          ]
+        ]
+      },
+      {
+        "scene_num": 7,
+        "badge": "SUBSCRIBE & TELEGRAM",
+        "title": "Verified Offers & Daily Deals",
+        "subtitle": "Join @trendiloots & Check Description Links",
+        "theme_color": "#22C55E",
+        "price_original": "Daily Alerts",
+        "price_discounted": "Free Updates",
+        "bullets": [
+          [
+            "Join @trendiloots",
+            "Live verified deals & contest updates on Telegram"
+          ],
+          [
+            "Trending Amazon Links",
+            "Mobiles, Headphones & Smart TVs in description"
+          ],
+          [
+            "Subscribe Trendi Loots",
+            "Tap Bell icon for verified daily guides"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "status": "PENDING",
+    "scheduled_date": "2026-12-23",
+    "completed_date": null,
+    "brand": "Coca-Cola India",
+    "contest_name": "Coke Food Loot Promotion 2026",
+    "grand_prize": "Tier 1 Food & Voucher Rewards (Coke2Home)",
+    "pack_cost": "Promo Beverage Packs",
+    "amazon_asin": "B07P7N5J43",
+    "official_contest_url": "https://www.coke2home.com",
+    "terms_url": "https://www.coke2home.com",
+    "promo_pack_details": "Coca-Cola promotional packs carrying the Coke Food Loot QR / unique code",
+    "sms_number": "coke2home.com (QR + OTP)",
+    "sms_format": "Scan QR & Verify Mobile OTP",
+    "entry_method": "Scan promo QR or visit coke2home.com with mobile OTP verification",
+    "last_date": "31 December 2026",
+    "contest_timing": "09:00 AM – 10:00 PM IST daily",
+    "participation_limit": "1 redemption per unique code; major prizes once per mobile number (18+ India, excl. Tamil Nadu)",
+    "topic_image": "assets/ecommerce_deal.jpg",
+    "thumbnail_path": "assets/thumbnails/day18_thumbnail.jpg",
+    "long_title": "Coca-Cola India Coke Food Loot Promotion 2026: Last Date, Timing & How to Participate (2026)",
+    "short1_title": "India Coke Food Loot Promotion 202 | Last Date & Rules! #shorts",
+    "short2_title": "India Live Offer (Last Date 31 December 2026) #shorts",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Coca-Cola India ka Coke Food Loot Promotion 2026! \n\nIs offer mein eligible packs par Tier 1 Food & Voucher Rewards (Coke2Home) jeetne ka bumper mauka mil raha hai! \n\nParticipate kaise karna hai? Bahut simple hai: Scan promo QR or visit coke2home.com with mobile OTP verification. \n\nAb teen zaroori rules dhyan se note karo taaki aapki entry invalid na ho! Pehla, is contest ki last date 31 December 2026 hai, ya jab tak promo stock available rahe. \n\nDoosra, contest timing: 09:00 AM – 10:00 PM IST daily. \n\nTeesra, participation limit: 1 redemption per unique code; major prizes once per mobile number (18+ India, excl. Tamil Nadu). \n\nHamesha pack ke official terms aur website zaroor check karein. Roz aise hi verified aur live offers ke liye Trendi Loots ko Subscribe karo, aur live deals ke liye Telegram join karo!",
+    "short1_script": "Coca-Cola India ka Coke Food Loot Promotion 2026 abhi live hai! Entry kaise karni hai? Scan promo QR or visit coke2home.com with mobile OTP verification. Last date 31 December 2026 hai, aur timing 09:00 AM – 10:00 PM IST daily! Participation limit aur puri details niche Related Video mein hai, abhi dekho!",
+    "short2_script": "Verified live update! Coca-Cola India Coke Food Loot Promotion 2026 ki last date 31 December 2026 hai! Timing: 09:00 AM – 10:00 PM IST daily. Limit: 1 redemption per unique code; major prizes once per mobile number (18+ India, excl. Tamil Nadu). Daily live deals aur official links ke liye Subscribe karo aur Telegram join karo!",
+    "scenes": [
+      {
+        "scene_num": 1,
+        "badge": "LIVE INDIA OFFER",
+        "title": "Coke Food Loot Promotion 2026",
+        "subtitle": "Coca-Cola India — Active December 2026",
+        "theme_color": "#EF4444",
+        "price_original": "Official Promo",
+        "price_discounted": "Promo Beverage Pac",
+        "bullets": [
+          [
+            "Brand: Coca-Cola India",
+            "Coke Food Loot Promotion 2026"
+          ],
+          [
+            "Rewards",
+            "Tier 1 Food"
+          ],
+          [
+            "Last Date",
+            "Valid till 31 December 2026"
+          ]
+        ]
+      },
+      {
+        "scene_num": 2,
+        "badge": "STEP 1: ELIGIBLE PACK",
+        "title": "Check Official Promo Pack",
+        "subtitle": "Verify Promo Callout Before Participating",
+        "theme_color": "#F59E0B",
+        "price_original": null,
+        "price_discounted": "Promo Beverage Pac",
+        "bullets": [
+          [
+            "Promo Pack Only",
+            "Look for official contest banner / QR on pack"
+          ],
+          [
+            "Read Pack T&C",
+            "Confirm campaign validity & eligible SKU"
+          ],
+          [
+            "Genuine Portal",
+            "https://www.coke2home.com"
+          ]
+        ]
+      },
+      {
+        "scene_num": 3,
+        "badge": "STEP 2: LAST DATE & TIMING",
+        "title": "Valid Till 31 December 2026",
+        "subtitle": "Timing: 09:00 AM – 10:00 PM IST daily",
+        "theme_color": "#10B981",
+        "price_original": "Deadline",
+        "price_discounted": "31 December 2026",
+        "bullets": [
+          [
+            "Last Date",
+            "Open till 31 December 2026 (or till stocks last)"
+          ],
+          [
+            "Contest Timing",
+            "09:00 AM – 10:00 PM IST daily"
+          ],
+          [
+            "Valid Entries",
+            "Submit only within active daily hours"
+          ]
+        ]
+      },
+      {
+        "scene_num": 4,
+        "badge": "STEP 3: HOW TO PARTICIPATE",
+        "title": "coke2home.com (QR + OTP)",
+        "subtitle": "Scan promo QR or visit coke2home.com with mobi",
+        "theme_color": "#3B82F6",
+        "price_original": null,
+        "price_discounted": "Scan QR & Verify Mobile ",
+        "bullets": [
+          [
+            "Entry Method",
+            "Scan promo QR or visit coke2home.com with mo"
+          ],
+          [
+            "OTP Verification",
+            "Keep active mobile number ready"
+          ],
+          [
+            "Save Proof",
+            "Keep pack/confirmation till claim completes"
+          ]
+        ]
+      },
+      {
+        "scene_num": 5,
+        "badge": "STEP 4: ENTRY LIMIT",
+        "title": "Participation Limit & Rules",
+        "subtitle": "Check How Many Times You Can Participate",
+        "theme_color": "#8B5CF6",
+        "price_original": "18+ India",
+        "price_discounted": "Official Rules",
+        "bullets": [
+          [
+            "Entry Limit",
+            "1 redemption per unique code; major prizes o"
+          ],
+          [
+            "Age & Residency",
+            "18+ Indian residents only"
+          ],
+          [
+            "State Rules",
+            "Check Tamil Nadu / regional exclusions in T&C"
+          ]
+        ]
+      },
+      {
+        "scene_num": 6,
+        "badge": "STEP 5: VERIFICATION",
+        "title": "Winner Verification & Claim",
+        "subtitle": "Always Use Official Brand Links Only",
+        "theme_color": "#EC4899",
+        "price_original": "Zero Hidden Fees",
+        "price_discounted": "Official Claim",
+        "bullets": [
+          [
+            "Official Portal Only",
+            "https://www.coke2home.com"
+          ],
+          [
+            "KYC / UPI Match",
+            "Use your own verified mobile / UPI ID"
+          ],
+          [
+            "No Scam Links",
+            "Never pay processing fees to claim prizes"
+          ]
+        ]
+      },
+      {
+        "scene_num": 7,
+        "badge": "SUBSCRIBE & TELEGRAM",
+        "title": "Verified Offers & Daily Deals",
+        "subtitle": "Join @trendiloots & Check Description Links",
+        "theme_color": "#22C55E",
+        "price_original": "Daily Alerts",
+        "price_discounted": "Free Updates",
+        "bullets": [
+          [
+            "Join @trendiloots",
+            "Live verified deals & contest updates on Telegram"
+          ],
+          [
+            "Trending Amazon Links",
+            "Mobiles, Headphones & Smart TVs in description"
+          ],
+          [
+            "Subscribe Trendi Loots",
+            "Tap Bell icon for verified daily guides"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "status": "PENDING",
+    "scheduled_date": "2026-12-24",
+    "completed_date": null,
+    "brand": "Amazon India Deals",
+    "contest_name": "Year-End Electronics & Flash Deals",
+    "grand_prize": "Verified Discounts on Mobiles, Headphones & Smart TVs",
+    "pack_cost": "Live Deal Prices",
+    "amazon_asin": "B075775P1M",
+    "official_contest_url": "https://www.amazon.in/deals?tag=trendiloot-21",
+    "terms_url": "https://www.amazon.in/deals?tag=trendiloot-21",
+    "promo_pack_details": "Verified Amazon India Lightning Deals & Bestsellers in Mobiles, Audio & TVs",
+    "sms_number": "amazon.in/deals",
+    "sms_format": "Claim Live Lightning Deal",
+    "entry_method": "Direct verified deal links in description & @trendiloots Telegram",
+    "last_date": "31 December 2026",
+    "contest_timing": "Live 24x7 (Lightning drops refresh every few hours)",
+    "participation_limit": "Usually 1 unit per Amazon account on Lightning Deals (till stock lasts)",
+    "topic_image": "assets/ecommerce_deal.jpg",
+    "thumbnail_path": "assets/thumbnails/day19_thumbnail.jpg",
+    "long_title": "Amazon India Deals Year-End Electronics & Flash Deals: Last Date, Timing & How to Participate (2026)",
+    "short1_title": "Amazon India Deals Year-End Electronics & Flash | Last Date & Rules! #shorts",
+    "short2_title": "Amazon India Deals Live Offer (Last Date 31 December 2026) #shorts",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Amazon India Deals ka Year-End Electronics & Flash Deals! Entry karne se pehle iski exact last date, timing aur participation limit zaroor jaan lijiye! \n\nYeh offer Live Deal Prices ke designated promo packs par live hai, jisme Verified Discounts on Mobiles, Headphones & Smart TVs mil rahe hain! \n\nParticipation process: Direct verified deal links in description & @trendiloots Telegram. \n\nLast date ki baat karein toh yeh campaign 31 December 2026 tak valid hai. \n\nDaily timing window hai: Live 24x7 (Lightning drops refresh every few hours). \n\nAur kitni baar participate kar sakte hain? Usually 1 unit per Amazon account on Lightning Deals (till stock lasts). \n\nOfficial terms aur eligibility check karke hi entry submit karein. Kal ka naya verified offer miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram par live updates check karo!",
+    "short1_script": "Amazon India Deals Year-End Electronics & Flash Deals mein entry karne se pehle 3 rules note karo! Last date 31 December 2026, timing Live 24x7 (Lightning drops refresh every few hours), aur Usually 1 unit per Amazon account on Lightning Deals (till stock lasts)! Puri official details niche Related Video mein hai!",
+    "short2_script": "Live offer alert! Amazon India Deals Year-End Electronics & Flash Deals 31 December 2026 tak valid hai. Timing: Live 24x7 (Lightning drops refresh every few hours). Entry method: Direct verified deal links in description & @trendiloots Telegram. Roz ke genuine updates ke liye Subscribe karo aur Telegram join karo!",
+    "scenes": [
+      {
+        "scene_num": 1,
+        "badge": "LIVE AMAZON INDIA DEALS OFFER",
+        "title": "Year-End Electronics & Flash Deals",
+        "subtitle": "Amazon India Deals — Active December 2026",
+        "theme_color": "#EF4444",
+        "price_original": "Official Promo",
+        "price_discounted": "Live Deal Prices",
+        "bullets": [
+          [
+            "Brand: Amazon India Deals",
+            "Year-End Electronics & Flash Deals"
+          ],
+          [
+            "Rewards",
+            "Verified Discounts on Mobiles, Headphones"
+          ],
+          [
+            "Last Date",
+            "Valid till 31 December 2026"
+          ]
+        ]
+      },
+      {
+        "scene_num": 2,
+        "badge": "STEP 1: ELIGIBLE PACK",
+        "title": "Check Official Promo Pack",
+        "subtitle": "Verify Promo Callout Before Participating",
+        "theme_color": "#F59E0B",
+        "price_original": null,
+        "price_discounted": "Live Deal Prices",
+        "bullets": [
+          [
+            "Promo Pack Only",
+            "Look for official contest banner / QR on pack"
+          ],
+          [
+            "Read Pack T&C",
+            "Confirm campaign validity & eligible SKU"
+          ],
+          [
+            "Genuine Portal",
+            "https://www.amazon.in/deals?tag=trendiloot-2"
+          ]
+        ]
+      },
+      {
+        "scene_num": 3,
+        "badge": "STEP 2: LAST DATE & TIMING",
+        "title": "Valid Till 31 December 2026",
+        "subtitle": "Timing: Live 24x7 (Lightning drops refresh eve",
+        "theme_color": "#10B981",
+        "price_original": "Deadline",
+        "price_discounted": "31 December 2026",
+        "bullets": [
+          [
+            "Last Date",
+            "Open till 31 December 2026 (or till stocks last)"
+          ],
+          [
+            "Contest Timing",
+            "Live 24x7 (Lightning drops refresh every few"
+          ],
+          [
+            "Valid Entries",
+            "Submit only within active daily hours"
+          ]
+        ]
+      },
+      {
+        "scene_num": 4,
+        "badge": "STEP 3: HOW TO PARTICIPATE",
+        "title": "amazon.in/deals",
+        "subtitle": "Direct verified deal links in description & @t",
+        "theme_color": "#3B82F6",
+        "price_original": null,
+        "price_discounted": "Claim Live Lightning Dea",
+        "bullets": [
+          [
+            "Entry Method",
+            "Direct verified deal links in description & "
+          ],
+          [
+            "OTP Verification",
+            "Keep active mobile number ready"
+          ],
+          [
+            "Save Proof",
+            "Keep pack/confirmation till claim completes"
+          ]
+        ]
+      },
+      {
+        "scene_num": 5,
+        "badge": "STEP 4: ENTRY LIMIT",
+        "title": "Participation Limit & Rules",
+        "subtitle": "Check How Many Times You Can Participate",
+        "theme_color": "#8B5CF6",
+        "price_original": "18+ India",
+        "price_discounted": "Official Rules",
+        "bullets": [
+          [
+            "Entry Limit",
+            "Usually 1 unit per Amazon account on Lightni"
+          ],
+          [
+            "Age & Residency",
+            "18+ Indian residents only"
+          ],
+          [
+            "State Rules",
+            "Check Tamil Nadu / regional exclusions in T&C"
+          ]
+        ]
+      },
+      {
+        "scene_num": 6,
+        "badge": "STEP 5: VERIFICATION",
+        "title": "Winner Verification & Claim",
+        "subtitle": "Always Use Official Brand Links Only",
+        "theme_color": "#EC4899",
+        "price_original": "Zero Hidden Fees",
+        "price_discounted": "Official Claim",
+        "bullets": [
+          [
+            "Official Portal Only",
+            "https://www.amazon.in/deals?tag=trendiloot-2"
+          ],
+          [
+            "KYC / UPI Match",
+            "Use your own verified mobile / UPI ID"
+          ],
+          [
+            "No Scam Links",
+            "Never pay processing fees to claim prizes"
+          ]
+        ]
+      },
+      {
+        "scene_num": 7,
+        "badge": "SUBSCRIBE & TELEGRAM",
+        "title": "Verified Offers & Daily Deals",
+        "subtitle": "Join @trendiloots & Check Description Links",
+        "theme_color": "#22C55E",
+        "price_original": "Daily Alerts",
+        "price_discounted": "Free Updates",
+        "bullets": [
+          [
+            "Join @trendiloots",
+            "Live verified deals & contest updates on Telegram"
+          ],
+          [
+            "Trending Amazon Links",
+            "Mobiles, Headphones & Smart TVs in description"
+          ],
+          [
+            "Subscribe Trendi Loots",
+            "Tap Bell icon for verified daily guides"
+          ]
+        ]
       }
     ]
   }
