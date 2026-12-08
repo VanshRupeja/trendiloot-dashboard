@@ -6,7 +6,7 @@
     "completed_date": null,
     "brand": "ITC Bingo Tedhe Medhe",
     "contest_name": "EAT.WIN.REPEAT Contest 2026",
-    "grand_prize": "Exciting Brand Prizes (See Official Pack T&C)",
+    "grand_prize": "Exciting Brand Prizes",
     "pack_cost": "₹10 & ₹20",
     "amazon_asin": "B00TX93V3O",
     "official_contest_url": "https://www.bingotedhemedhe.co.in",
@@ -14,18 +14,18 @@
     "promo_pack_details": "Bingo! Tedhe Medhe packs carrying the 'EAT.WIN.REPEAT' promo banner and front-of-pack QR code",
     "sms_number": "QR Scan (bingotedhemedhe.co.in)",
     "sms_format": "Scan Pack QR & Submit Details",
-    "entry_method": "Front-of-pack QR code scan on bingotedhemedhe.co.in",
+    "entry_method": "Scan front-of-pack QR code on bingotedhemedhe.co.in",
     "last_date": "31 December 2026",
-    "contest_timing": "Open 24x7 till 31 Dec 2026 (23:59:59 IST)",
-    "participation_limit": "1 entry per unique promo pack; 18+ Indian residents (not valid in Tamil Nadu)",
+    "contest_timing": "Open 24x7 till midnight",
+    "participation_limit": "1 entry per unique code; 18+ India (excl. Tamil Nadu)",
     "topic_image": "assets/bingo_ps5_promo.jpg",
     "thumbnail_path": "assets/thumbnails/day16_thumbnail.jpg",
     "long_title": "ITC Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026: Last Date, Timing & How to Participate (2026)",
     "short1_title": "Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 | Last Date & Rules! #shorts",
     "short2_title": "Bingo Tedhe Medhe Live Offer (Last Date 31 December 2026) #shorts",
-    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — ITC Bingo Tedhe Medhe ka EAT.WIN.REPEAT Contest 2026! Entry karne se pehle iski exact last date, timing aur participation limit zaroor jaan lijiye! \n\nYeh offer ₹10 ke designated promo packs par live hai, jisme Exciting Brand Prizes (See Official Pack T&C) mil rahe hain! \n\nParticipation process: Front-of-pack QR code scan on bingotedhemedhe.co.in. \n\nLast date ki baat karein toh yeh campaign 31 December 2026 tak valid hai. \n\nDaily timing window hai: Open 24x7 till 31 Dec 2026 (23:59:59 IST). \n\nAur kitni baar participate kar sakte hain? 1 entry per unique promo pack; 18+ Indian residents (not valid in Tamil Nadu). \n\nOfficial terms aur eligibility check karke hi entry submit karein. Kal ka naya verified offer miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram par live updates check karo!",
-    "short1_script": "Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 mein entry karne se pehle 3 rules note karo! Last date 31 December 2026, timing Open 24x7 till 31 Dec 2026 (23:59:59 IST), aur 1 entry per unique promo pack; 18+ Indian residents (not valid in Tamil Nadu)! Puri official details niche Related Video mein hai!",
-    "short2_script": "Live offer alert! ITC Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 31 December 2026 tak valid hai. Timing: Open 24x7 till 31 Dec 2026 (23:59:59 IST). Entry method: Front-of-pack QR code scan on bingotedhemedhe.co.in. Roz ke genuine updates ke liye Subscribe karo aur Telegram join karo!",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — ITC Bingo Tedhe Medhe ka EAT.WIN.REPEAT Contest 2026, jisme eligible packs par mil rahe hain Exciting Brand Prizes! \n\nAb मैं aapko is contest mein kaise participate karna hai, aur contest ki timing aur terms and conditions ke baare mein batati hoon! \n\nParticipation process bahut simple hai: Scan front-of-pack QR code on bingotedhemedhe.co.in. \n\nLast date ki baat karein toh yeh campaign 31 December 2026 tak live hai, aur daily timing hai Open 24x7 till midnight. \n\nParticipation limit aur T&C: 1 entry per unique code; 18+ India (excl. Tamil Nadu). Official website par eligibility check karke hi entry submit karein. \n\nKal ka naya live contest miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram par live updates check karo!",
+    "short1_script": "Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 mein jeetne ka mauka — Exciting Brand Prizes! Last date 31 December 2026, timing Open 24x7 till midnight, aur 1 entry per unique code; 18+ India (excl. Tamil Nadu)! Puri official details niche Related Video mein hai!",
+    "short2_script": "Live offer alert! ITC Bingo Tedhe Medhe EAT.WIN.REPEAT Contest 2026 31 December 2026 tak valid hai — Exciting Brand Prizes! Timing: Open 24x7 till midnight. Entry: Scan front-of-pack QR code on bingotedhemedhe.co.in. Roz ke genuine updates ke liye Subscribe karo aur Telegram join karo!",
     "scenes": [
       {
         "scene_num": 1,
@@ -42,7 +42,7 @@
           ],
           [
             "Rewards",
-            "Exciting Brand Prizes (See Official Pack T"
+            "Exciting Brand Prizes"
           ],
           [
             "Last Date",
@@ -77,7 +77,7 @@
         "scene_num": 3,
         "badge": "STEP 2: LAST DATE & TIMING",
         "title": "Valid Till 31 December 2026",
-        "subtitle": "Timing: Open 24x7 till 31 Dec 2026 (23:59:59 I",
+        "subtitle": "Timing: Open 24x7 till midnight",
         "theme_color": "#10B981",
         "price_original": "Deadline",
         "price_discounted": "31 December 2026",
@@ -88,7 +88,7 @@
           ],
           [
             "Contest Timing",
-            "Open 24x7 till 31 Dec 2026 (23:59:59 IST)"
+            "Open 24x7 till midnight"
           ],
           [
             "Valid Entries",
@@ -100,14 +100,14 @@
         "scene_num": 4,
         "badge": "STEP 3: HOW TO PARTICIPATE",
         "title": "QR Scan (bingotedhemedhe.co.",
-        "subtitle": "Front-of-pack QR code scan on bingotedhemedhe.",
+        "subtitle": "Scan front-of-pack QR code on bingotedhemedhe.",
         "theme_color": "#3B82F6",
         "price_original": null,
         "price_discounted": "Scan Pack QR & Submit De",
         "bullets": [
           [
             "Entry Method",
-            "Front-of-pack QR code scan on bingotedhemedh"
+            "Scan front-of-pack QR code on bingotedhemedh"
           ],
           [
             "OTP Verification",
@@ -130,7 +130,7 @@
         "bullets": [
           [
             "Entry Limit",
-            "1 entry per unique promo pack; 18+ Indian re"
+            "1 entry per unique code; 18+ India (excl. Ta"
           ],
           [
             "Age & Residency",
@@ -197,7 +197,7 @@
     "completed_date": null,
     "brand": "Ferrero Tic Tac",
     "contest_name": "Tic Tac Scan & Win Offer 2026",
-    "grand_prize": "Assured Cashback / Promo Rewards (Pack Terms)",
+    "grand_prize": "Assured Cashback & Promo Rewards",
     "pack_cost": "Designated Scan & Win Packs",
     "amazon_asin": "B075775P1M",
     "official_contest_url": "https://www.tictac.com/in/en/",
@@ -205,18 +205,18 @@
     "promo_pack_details": "Designated Tic Tac 'Scan & Win' promotional packs (Hanger / Hangsell / Display Box)",
     "sms_number": "QR Scan (tictac.com)",
     "sms_format": "Scan Pack QR + Mobile OTP",
-    "entry_method": "Scan QR code printed on promo pack & verify via OTP on tictac.com",
+    "entry_method": "Scan promo pack QR code & verify via mobile OTP on tictac.com",
     "last_date": "31 December 2026",
-    "contest_timing": "09:00 AM – 07:00 PM IST daily (till stocks last)",
-    "participation_limit": "1 entry per unique pack code; 18+ Indian residents (excl. restricted states)",
+    "contest_timing": "09:00 AM - 07:00 PM IST daily",
+    "participation_limit": "1 entry per unique pack code; 18+ Indian residents",
     "topic_image": "assets/ecommerce_deal.jpg",
     "thumbnail_path": "assets/thumbnails/day17_thumbnail.jpg",
     "long_title": "Ferrero Tic Tac Tic Tac Scan & Win Offer 2026: Last Date, Timing & How to Participate (2026)",
     "short1_title": "Ferrero Tic Tac Tic Tac Scan & Win Offer 202 | Last Date & Rules! #shorts",
     "short2_title": "Ferrero Tic Tac Live Offer (Last Date 31 December 2026) #shorts",
-    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Ferrero Tic Tac ka Tic Tac Scan & Win Offer 2026! \n\nIsme eligible users ko Assured Cashback / Promo Rewards (Pack Terms) jeetne ka shandaar chance mil raha hai! \n\nStep-by-step process: Scan QR code printed on promo pack & verify via OTP on tictac.com. \n\nImportant dates aur rules note kar lo: is contest ki last date 31 December 2026 hai. \n\nParticipation timing: 09:00 AM – 07:00 PM IST daily (till stocks last). \n\nParticipation limit: 1 entry per unique pack code; 18+ Indian residents (excl. restricted states). \n\nEntry submit karne se pehle official pack par diye rules aur state eligibility zaroor verify karein. Roz aise hi genuine contest details aur verified deals ke liye Trendi Loots ko Subscribe karo, aur description se Telegram aur Amazon deals check karo!",
-    "short1_script": "Ferrero Tic Tac ka Tic Tac Scan & Win Offer 2026 31 December 2026 tak live hai! Timing: 09:00 AM – 07:00 PM IST daily (till stocks last). Limit: 1 entry per unique pack code; 18+ Indian residents (excl. restricted states). Complete verified guide niche Related Video mein hai, tap karke dekho!",
-    "short2_script": "Ferrero Tic Tac verified update! Scan QR code printed on promo pack & verify via OTP on tictac.com. Last date: 31 December 2026. Timing: 09:00 AM – 07:00 PM IST daily (till stocks last). Daily genuine offers ke liye Subscribe karo aur Telegram join karo!",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Ferrero Tic Tac ka Tic Tac Scan & Win Offer 2026, jisme aap jeet sakte hain Assured Cashback & Promo Rewards! \n\nAb मैं aapko is contest mein kaise participate karna hai, aur contest ki timing aur terms and conditions ke baare mein batati hoon! \n\nStep-by-step entry process: Scan promo pack QR code & verify via mobile OTP on tictac.com. \n\nImportant date aur timing note kar lo: last date 31 December 2026 hai, aur timing hai 09:00 AM - 07:00 PM IST daily. \n\nTerms and conditions aur limit: 1 entry per unique pack code; 18+ Indian residents. Entry submit karne se pehle official pack rules zaroor verify karein. \n\nRoz aise hi live contest details aur verified deals ke liye Trendi Loots ko Subscribe karo, aur description se Telegram aur Amazon deals check karo!",
+    "short1_script": "Ferrero Tic Tac ka Tic Tac Scan & Win Offer 2026 31 December 2026 tak live hai! Timing: 09:00 AM - 07:00 PM IST daily. Limit: 1 entry per unique pack code; 18+ Indian residents. Complete verified guide niche Related Video mein hai, tap karke dekho!",
+    "short2_script": "Ferrero Tic Tac verified update! Scan promo pack QR code & verify via mobile OTP on tictac.com. Last date: 31 December 2026. Timing: 09:00 AM - 07:00 PM IST daily. Daily genuine offers ke liye Subscribe karo aur Telegram join karo!",
     "scenes": [
       {
         "scene_num": 1,
@@ -233,7 +233,7 @@
           ],
           [
             "Rewards",
-            "Assured Cashback / Promo Rewards (Pack Ter"
+            "Assured Cashback"
           ],
           [
             "Last Date",
@@ -268,7 +268,7 @@
         "scene_num": 3,
         "badge": "STEP 2: LAST DATE & TIMING",
         "title": "Valid Till 31 December 2026",
-        "subtitle": "Timing: 09:00 AM – 07:00 PM IST daily (till st",
+        "subtitle": "Timing: 09:00 AM - 07:00 PM IST daily",
         "theme_color": "#10B981",
         "price_original": "Deadline",
         "price_discounted": "31 December 2026",
@@ -279,7 +279,7 @@
           ],
           [
             "Contest Timing",
-            "09:00 AM – 07:00 PM IST daily (till stocks l"
+            "09:00 AM - 07:00 PM IST daily"
           ],
           [
             "Valid Entries",
@@ -291,14 +291,14 @@
         "scene_num": 4,
         "badge": "STEP 3: HOW TO PARTICIPATE",
         "title": "QR Scan (tictac.com)",
-        "subtitle": "Scan QR code printed on promo pack & verify vi",
+        "subtitle": "Scan promo pack QR code & verify via mobile OT",
         "theme_color": "#3B82F6",
         "price_original": null,
         "price_discounted": "Scan Pack QR + Mobile OT",
         "bullets": [
           [
             "Entry Method",
-            "Scan QR code printed on promo pack & verify "
+            "Scan promo pack QR code & verify via mobile "
           ],
           [
             "OTP Verification",
@@ -388,7 +388,7 @@
     "completed_date": null,
     "brand": "Coca-Cola India",
     "contest_name": "Coke Food Loot Promotion 2026",
-    "grand_prize": "Tier 1 Food & Voucher Rewards (Coke2Home)",
+    "grand_prize": "Tier 1 Food & Voucher Rewards",
     "pack_cost": "Promo Beverage Packs",
     "amazon_asin": "B07P7N5J43",
     "official_contest_url": "https://www.coke2home.com",
@@ -396,18 +396,18 @@
     "promo_pack_details": "Coca-Cola promotional packs carrying the Coke Food Loot QR / unique code",
     "sms_number": "coke2home.com (QR + OTP)",
     "sms_format": "Scan QR & Verify Mobile OTP",
-    "entry_method": "Scan promo QR or visit coke2home.com with mobile OTP verification",
+    "entry_method": "Scan pack QR or visit coke2home.com with mobile OTP",
     "last_date": "31 December 2026",
-    "contest_timing": "09:00 AM – 10:00 PM IST daily",
-    "participation_limit": "1 redemption per unique code; major prizes once per mobile number (18+ India, excl. Tamil Nadu)",
+    "contest_timing": "09:00 AM - 10:00 PM IST daily",
+    "participation_limit": "1 per unique code; major prizes once per mobile (excl. TN)",
     "topic_image": "assets/ecommerce_deal.jpg",
     "thumbnail_path": "assets/thumbnails/day18_thumbnail.jpg",
     "long_title": "Coca-Cola India Coke Food Loot Promotion 2026: Last Date, Timing & How to Participate (2026)",
     "short1_title": "India Coke Food Loot Promotion 202 | Last Date & Rules! #shorts",
     "short2_title": "India Live Offer (Last Date 31 December 2026) #shorts",
-    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Coca-Cola India ka Coke Food Loot Promotion 2026! \n\nIs offer mein eligible packs par Tier 1 Food & Voucher Rewards (Coke2Home) jeetne ka bumper mauka mil raha hai! \n\nParticipate kaise karna hai? Bahut simple hai: Scan promo QR or visit coke2home.com with mobile OTP verification. \n\nAb teen zaroori rules dhyan se note karo taaki aapki entry invalid na ho! Pehla, is contest ki last date 31 December 2026 hai, ya jab tak promo stock available rahe. \n\nDoosra, contest timing: 09:00 AM – 10:00 PM IST daily. \n\nTeesra, participation limit: 1 redemption per unique code; major prizes once per mobile number (18+ India, excl. Tamil Nadu). \n\nHamesha pack ke official terms aur website zaroor check karein. Roz aise hi verified aur live offers ke liye Trendi Loots ko Subscribe karo, aur live deals ke liye Telegram join karo!",
-    "short1_script": "Coca-Cola India ka Coke Food Loot Promotion 2026 abhi live hai! Entry kaise karni hai? Scan promo QR or visit coke2home.com with mobile OTP verification. Last date 31 December 2026 hai, aur timing 09:00 AM – 10:00 PM IST daily! Participation limit aur puri details niche Related Video mein hai, abhi dekho!",
-    "short2_script": "Verified live update! Coca-Cola India Coke Food Loot Promotion 2026 ki last date 31 December 2026 hai! Timing: 09:00 AM – 10:00 PM IST daily. Limit: 1 redemption per unique code; major prizes once per mobile number (18+ India, excl. Tamil Nadu). Daily live deals aur official links ke liye Subscribe karo aur Telegram join karo!",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Coca-Cola India ka Coke Food Loot Promotion 2026, jisme aap jeet sakte hain Tier 1 Food & Voucher Rewards! \n\nAb मैं aapko is contest mein kaise participate karna hai, aur contest ki timing aur terms and conditions ke baare mein batati hoon! \n\nSabse pehle participate kaise karna hai: Scan pack QR or visit coke2home.com with mobile OTP. \n\nAb iski last date aur timing note karein: yeh contest 31 December 2026 tak valid hai, aur contest timing hai 09:00 AM - 10:00 PM IST daily. \n\nAur kitni baar participate kar sakte hain? 1 per unique code; major prizes once per mobile (excl. TN). Hamesha official pack par diye terms and conditions zaroor check karein. \n\nRoz aise hi live contests aur deals ke liye Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram join karo!",
+    "short1_script": "Coca-Cola India ka Coke Food Loot Promotion 2026 abhi live hai, jisme jeet sakte hain Tier 1 Food! Entry: Scan pack QR or visit coke2home.com with mobile OTP. Last date 31 December 2026, timing 09:00 AM - 10:00 PM IST daily! Puri terms aur details niche Related Video mein hai, abhi dekho!",
+    "short2_script": "Live contest alert! Coca-Cola India Coke Food Loot Promotion 2026 mein jeetein Tier 1 Food! Last date: 31 December 2026. Timing: 09:00 AM - 10:00 PM IST daily. Limit: 1 per unique code; major prizes once per mobile (excl. TN). Daily live deals ke liye Subscribe karo aur Telegram join karo!",
     "scenes": [
       {
         "scene_num": 1,
@@ -459,7 +459,7 @@
         "scene_num": 3,
         "badge": "STEP 2: LAST DATE & TIMING",
         "title": "Valid Till 31 December 2026",
-        "subtitle": "Timing: 09:00 AM – 10:00 PM IST daily",
+        "subtitle": "Timing: 09:00 AM - 10:00 PM IST daily",
         "theme_color": "#10B981",
         "price_original": "Deadline",
         "price_discounted": "31 December 2026",
@@ -470,7 +470,7 @@
           ],
           [
             "Contest Timing",
-            "09:00 AM – 10:00 PM IST daily"
+            "09:00 AM - 10:00 PM IST daily"
           ],
           [
             "Valid Entries",
@@ -482,14 +482,14 @@
         "scene_num": 4,
         "badge": "STEP 3: HOW TO PARTICIPATE",
         "title": "coke2home.com (QR + OTP)",
-        "subtitle": "Scan promo QR or visit coke2home.com with mobi",
+        "subtitle": "Scan pack QR or visit coke2home.com with mobil",
         "theme_color": "#3B82F6",
         "price_original": null,
         "price_discounted": "Scan QR & Verify Mobile ",
         "bullets": [
           [
             "Entry Method",
-            "Scan promo QR or visit coke2home.com with mo"
+            "Scan pack QR or visit coke2home.com with mob"
           ],
           [
             "OTP Verification",
@@ -512,7 +512,7 @@
         "bullets": [
           [
             "Entry Limit",
-            "1 redemption per unique code; major prizes o"
+            "1 per unique code; major prizes once per mob"
           ],
           [
             "Age & Residency",
@@ -596,9 +596,9 @@
     "long_title": "Amazon India Deals Year-End Electronics & Flash Deals: Last Date, Timing & How to Participate (2026)",
     "short1_title": "Amazon India Deals Year-End Electronics & Flash | Last Date & Rules! #shorts",
     "short2_title": "Amazon India Deals Live Offer (Last Date 31 December 2026) #shorts",
-    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Amazon India Deals ka Year-End Electronics & Flash Deals! Entry karne se pehle iski exact last date, timing aur participation limit zaroor jaan lijiye! \n\nYeh offer Live Deal Prices ke designated promo packs par live hai, jisme Verified Discounts on Mobiles, Headphones & Smart TVs mil rahe hain! \n\nParticipation process: Direct verified deal links in description & @trendiloots Telegram. \n\nLast date ki baat karein toh yeh campaign 31 December 2026 tak valid hai. \n\nDaily timing window hai: Live 24x7 (Lightning drops refresh every few hours). \n\nAur kitni baar participate kar sakte hain? Usually 1 unit per Amazon account on Lightning Deals (till stock lasts). \n\nOfficial terms aur eligibility check karke hi entry submit karein. Kal ka naya verified offer miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram par live updates check karo!",
-    "short1_script": "Amazon India Deals Year-End Electronics & Flash Deals mein entry karne se pehle 3 rules note karo! Last date 31 December 2026, timing Live 24x7 (Lightning drops refresh every few hours), aur Usually 1 unit per Amazon account on Lightning Deals (till stock lasts)! Puri official details niche Related Video mein hai!",
-    "short2_script": "Live offer alert! Amazon India Deals Year-End Electronics & Flash Deals 31 December 2026 tak valid hai. Timing: Live 24x7 (Lightning drops refresh every few hours). Entry method: Direct verified deal links in description & @trendiloots Telegram. Roz ke genuine updates ke liye Subscribe karo aur Telegram join karo!",
+    "long_script": "Trendi Loots channel mein aapka swagat hai! Aaj hum leke aaye hain aapke liye ek naya live contest — Amazon India Deals ka Year-End Electronics & Flash Deals, jisme eligible packs par mil rahe hain Verified Discounts on Mobiles, Headphones & Smart TVs! \n\nAb मैं aapko is contest mein kaise participate karna hai, aur contest ki timing aur terms and conditions ke baare mein batati hoon! \n\nParticipation process bahut simple hai: Direct verified deal links in description & @trendiloots Telegram. \n\nLast date ki baat karein toh yeh campaign 31 December 2026 tak live hai, aur daily timing hai Live 24x7 (Lightning drops refresh every few hours). \n\nParticipation limit aur T&C: Usually 1 unit per Amazon account on Lightning Deals (till stock lasts). Official website par eligibility check karke hi entry submit karein. \n\nKal ka naya live contest miss na ho isliye abhi Trendi Loots ko Subscribe karke Bell ON karo, aur Telegram par live updates check karo!",
+    "short1_script": "Amazon India Deals Year-End Electronics & Flash Deals mein jeetne ka mauka — Verified Discounts on Mobiles, Headphones! Last date 31 December 2026, timing Live 24x7 (Lightning drops refresh every few hours), aur Usually 1 unit per Amazon account on Lightning Deals (till stock lasts)! Puri official details niche Related Video mein hai!",
+    "short2_script": "Live offer alert! Amazon India Deals Year-End Electronics & Flash Deals 31 December 2026 tak valid hai — Verified Discounts on Mobiles, Headphones! Timing: Live 24x7 (Lightning drops refresh every few hours). Entry: Direct verified deal links in description & @trendiloots Telegram. Roz ke genuine updates ke liye Subscribe karo aur Telegram join karo!",
     "scenes": [
       {
         "scene_num": 1,
